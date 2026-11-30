@@ -19,7 +19,7 @@ const hasPrice = (offer) => offer.dates.some(date => date.amount != null);
 function groupByRoute(offers) {
   const routes = new Map();
   for (const fare of offers) {
-    const key = fare.validUntil ? fare.airline + ' offers' : fare.origin + ' → ' + fare.destination;
+    const key = !fare.origin || !fare.destination ? fare.airline + ' offers' : fare.origin + ' → ' + fare.destination;
     if (!routes.has(key)) routes.set(key, []);
     routes.get(key).push(fare);
   }
