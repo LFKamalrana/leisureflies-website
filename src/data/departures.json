@@ -2539,6 +2539,24 @@
     ]
   },
   {
+    "origin": "Chennai",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6005 · MAA 08:20 → IXC 11:10",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 13240,
+        "dates": [
+          "2026-12-29"
+        ]
+      }
+    ]
+  },
+  {
     "origin": "Hyderabad",
     "destination": "Chandigarh",
     "airline": "IndiGo",
@@ -3015,6 +3033,24 @@
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
+    "schedule": "6E 2264 · NMI 15:35 → IXC 17:50",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 11127.76,
+        "dates": [
+          "2026-12-19"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Navi Mumbai",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
     "schedule": "6E 494 · NMI 11:40 → IXC 13:50",
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
@@ -3041,6 +3077,309 @@
         "fare": 10170.96,
         "dates": [
           "2026-12-20"
+        ]
+      },
+      {
+        "fare": 10201.12,
+        "dates": [
+          "2026-12-19"
+        ]
+      },
+      {
+        "fare": 10518.32,
+        "dates": [
+          "2026-12-20"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Patna",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 5336, 6E 5162 · PAT 13:15 → IXC 19:40 · 1 Stop",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 8009.84,
+        "dates": [
+          "2026-12-20"
+        ]
+      },
+      {
+        "fare": 9567.76,
+        "dates": [
+          "2026-12-27"
+        ]
+      },
+      {
+        "fare": 10012.88,
+        "dates": [
+          "2026-12-27"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Patna",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6485 · PAT 13:05 → IXC 15:00",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 7676,
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "fare": 7787.28,
+        "dates": [
+          "2026-12-28",
+          "2026-12-30"
+        ]
+      },
+      {
+        "fare": 7898.56,
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "fare": 8121.12,
+        "dates": [
+          "2026-12-26"
+        ]
+      },
+      {
+        "fare": 8828.32,
+        "dates": [
+          "2026-12-30"
+        ]
+      },
+      {
+        "fare": 9014.48,
+        "dates": [
+          "2026-12-29"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Pune",
+    "destination": "Amritsar",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6111 · PNQ 13:20 → ATQ 15:40",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 8388,
+        "dates": [
+          "2026-12-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Pune",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 242 · PNQ 04:15 → IXC 06:30",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 9237.04,
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "fare": 9790.32,
+        "dates": [
+          "2026-12-29"
+        ]
+      },
+      {
+        "fare": 10346.72,
+        "dates": [
+          "2026-12-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Srinagar",
+    "destination": "Amritsar",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6112 · SXR 17:55 → ATQ 18:55",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 5270,
+        "dates": [
+          "2026-12-21"
+        ]
+      },
+      {
+        "fare": 5300,
+        "dates": [
+          "2026-12-13"
+        ]
+      },
+      {
+        "fare": 5334.96,
+        "dates": [
+          "2026-12-13",
+          "2026-12-21",
+          "2026-12-22"
+        ]
+      },
+      {
+        "fare": 5482,
+        "dates": [
+          "2026-12-22"
+        ]
+      },
+      {
+        "fare": 5500,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 5542.96,
+        "dates": [
+          "2026-12-23"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Srinagar",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 2148 · SXR 17:35 → IXC 18:40",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 6178.4,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 6506,
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "fare": 6572.56,
+        "dates": [
+          "2026-12-19"
+        ]
+      },
+      {
+        "fare": 6600,
+        "dates": [
+          "2026-12-19"
+        ]
+      },
+      {
+        "fare": 6686.96,
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "fare": 6700,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 6740,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 6790.96,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 6894.96,
+        "dates": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "fare": 6900,
+        "dates": [
+          "2026-12-25"
+        ]
+      },
+      {
+        "fare": 7000,
+        "dates": [
+          "2026-12-24"
+        ]
+      },
+      {
+        "fare": 7134.16,
+        "dates": [
+          "2026-12-23"
+        ]
+      },
+      {
+        "fare": 7780,
+        "dates": [
+          "2026-12-26"
+        ]
+      },
+      {
+        "fare": 8226.16,
+        "dates": [
+          "2026-12-26"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Srinagar",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 229 · SXR 14:45 → IXC 15:55",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 7780,
+        "dates": [
+          "2026-12-21"
         ]
       }
     ]
