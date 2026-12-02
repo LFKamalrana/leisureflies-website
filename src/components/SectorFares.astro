@@ -8,6 +8,7 @@ const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', y
 const dateLabel = (s) => day.format(new Date(s + 'T12:00:00Z'));
 const builtAt = Date.now();
 function availableDates(offer) {
+  if (offer.dailyFrom) return [{ pair: offer.dailyFrom, amount: null, cutoff: null }];
   const dated = offer.validUntil ? [{ pair: offer.validUntil, amount: null }] :
     offer.groups.flatMap(group => group.dates.map(pair => ({ pair, amount: group.fare })));
   return dated.map(date => ({ ...date, cutoff: departureCutoff(offer, date.pair) }))
@@ -67,10 +68,10 @@ function priceSummary(offers) {
             {o.note && <p>{o.note}</p>}
             {o.kind !== 'Package' && o.termsConfirmed !== false && <small>Non-refundable · Changes are not permitted.</small>}</div>
             <div class="fare-choice">
-              <label>{o.validUntil ? 'Offer validity' : o.kind === 'One way' ? 'Departure and fare' : 'Departure, return and price'}
+              <label>{o.dailyFrom ? 'Service starts' : o.validUntil ? 'Offer validity' : o.kind === 'One way' ? 'Departure and fare' : 'Departure, return and price'}
                 <select>{o.dates.map(d => {
                   const [depart, back] = d.pair.split('/');
-                  const label = (o.validUntil ? 'Through ' : '') + dateLabel(depart) + (back ? ' – ' + dateLabel(back) : '');
+                  const label = (o.dailyFrom ? 'Daily from ' : o.validUntil ? 'Through ' : '') + dateLabel(depart) + (back ? ' – ' + dateLabel(back) : '');
                   return <option value={depart} data-amount={d.amount} data-cutoff={d.cutoff}>{label} · {money(d.amount)}</option>;
                 })}</select>
               </label>
@@ -147,6 +148,7 @@ function priceSummary(offers) {
     for (const offer of board.querySelectorAll<HTMLElement>('.fare-option')) {
       const select = offer.querySelector('select')!;
       for (const option of [...select.options]) {
+        if (!option.hasAttribute('data-cutoff')) continue;
         const cutoff = Number(option.dataset.cutoff);
         if (cutoff > now) nextCutoff = Math.min(cutoff, nextCutoff);
         else option.remove();
