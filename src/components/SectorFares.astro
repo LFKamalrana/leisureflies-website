@@ -8,6 +8,7 @@ const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', y
 const dateLabel = (s) => day.format(new Date(s + 'T12:00:00Z'));
 const builtAt = Date.now();
 function availableDates(offer) {
+  if (offer.datesOnRequest) return [{ pair: '', amount: null, cutoff: null }];
   if (offer.dailyFrom) return [{ pair: offer.dailyFrom, amount: null, cutoff: null }];
   const dated = offer.validUntil ? [{ pair: offer.validUntil, amount: null }] :
     offer.groups.flatMap(group => group.dates.map(pair => ({ pair, amount: group.fare })));
@@ -71,7 +72,7 @@ function priceSummary(offers) {
               <label>{o.dailyFrom ? 'Service starts' : o.validUntil ? 'Offer validity' : o.kind === 'One way' ? 'Departure and fare' : 'Departure, return and price'}
                 <select>{o.dates.map(d => {
                   const [depart, back] = d.pair.split('/');
-                  const label = (o.dailyFrom ? 'Daily from ' : o.validUntil ? 'Through ' : '') + dateLabel(depart) + (back ? ' – ' + dateLabel(back) : '');
+                  const label = o.datesOnRequest ? 'Dates on request' : (o.dailyFrom ? 'Daily from ' : o.validUntil ? 'Through ' : '') + dateLabel(depart) + (back ? ' – ' + dateLabel(back) : '');
                   return <option value={depart} data-amount={d.amount} data-cutoff={d.cutoff}>{label} · {money(d.amount)}</option>;
                 })}</select>
               </label>
@@ -191,7 +192,9 @@ function priceSummary(offers) {
     const selected = offer.querySelector('select')!.selectedOptions[0];
     const link = offer.querySelector('a')!;
     const url = new URL(link.href);
-    url.searchParams.set('text', 'Hi LeisureFlies, please confirm ' + offer.dataset.description + ' for ' + selected.textContent + '.');
+    url.searchParams.set('text', selected.value
+      ? 'Hi LeisureFlies, please confirm ' + offer.dataset.description + ' for ' + selected.textContent + '.'
+      : 'Hi LeisureFlies, please share available dates and fares for ' + offer.dataset.description + '.');
     link.href = url.href;
   }
   board.addEventListener('change', event => {
