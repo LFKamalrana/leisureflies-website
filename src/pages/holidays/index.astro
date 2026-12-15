@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import DestinationCard from '../../components/DestinationCard.astro';
 import { DEST, wa } from '../../data/site.js';
 ---
-<Base title="Holiday Packages from Chandigarh" description="Explore customized holiday packages from Chandigarh to Bali, Thailand, Dubai, Maldives, Kashmir, Kerala, Goa and more. Request a tailored travel quote.">
+<Base title="Holiday Packages from Chandigarh" description="Tailor your holiday from Chandigarh. Compare trips to Bali, Thailand, Dubai, the Maldives, Kashmir and more. Ask for a quote with or without flights.">
   <div class="wrap">
     <div class="crumbs"><a href="/">Home</a> / Holidays</div>
     <section style="padding-bottom:20px">
@@ -25,8 +25,8 @@ import { DEST, wa } from '../../data/site.js';
     </div>
     <p class="note" style="padding-bottom:10px">More destinations are on the way, including Malaysia, Almaty and Azerbaijan. Ask us if you want somewhere not listed.</p>
     <div class="cta-band">
-      <div><h2>Not sure where to go?</h2><p>Tell us your departure city, dates, number of travellers and budget. Let us know if you want flights included so we can quote a trip you can compare.</p></div>
-      <a class="btn btn-sun" href={wa('Hi LeisureFlies, I need help choosing a holiday destination.')} target="_blank" rel="noopener">Ask on WhatsApp</a>
+      <div><h2>Get a holiday quote you can compare</h2><p>Share where you’re leaving from, your dates, the number of travellers and your budget. Tell us if you want flights included so we can show what the quote covers.</p></div>
+      <a class="btn btn-sun" href={wa('Hi LeisureFlies, I’d like a holiday quote.\nDestination (if known):\nDeparture city:\nTravel dates:\nTravellers:\nBudget:\nInclude flights (yes/no):')} target="_blank" rel="noopener">Get a holiday quote on WhatsApp</a>
     </div>
   </div>
 </Base>
