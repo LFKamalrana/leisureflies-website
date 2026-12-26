@@ -37,6 +37,13 @@ const line = SITE.phones[0];
         <label>Guests<input type="number" min="1" max="200" id="guests" value="2"/></label>
       </div>
       <div role="alert" id="warning"></div>
+      <div id="choice" hidden>
+        <label><input type="checkbox" autocomplete="off" id="measure"/> Allow optional ad measurement</label>
+        <details><summary>What gets shared?</summary>
+          OpenAI and Google Analytics can use cookies, browser and ad identifiers and button taps to measure this ad. Google also receives the chosen destination. OpenAI may match hashed contact details if detected. We do not include your quote, travel dates or reference in these events. Uncheck to stop measurement here. Both buttons work either way.
+        </details>
+      </div>
+      <p id="testNote" role="status" hidden></p>
       <button class="action chat" id="chat" type="button">Get a quote on WhatsApp ↗</button>
       <noscript><a href="https://wa.me/919814710087">Open WhatsApp without dates</a></noscript>
       <a class="action phone" id="phone" href={'tel:'+line.tel}>Call {line.label}</a>
@@ -49,6 +56,7 @@ const line = SITE.phones[0];
       const el=id=>document.getElementById(id), q=new URLSearchParams(location.search);
       const ad=q.get('utm_content'), paid=q.get('utm_source')==='chatgpt' && q.get('utm_medium')==='cpc' &&
         q.get('utm_campaign')==='ny27_hotels' && ['himachal','goa'].includes(ad);
+      const preview=paid && q.get('check')==='preview', desk=q.get('check')==='desk';
       const dest=el('where'), start=el('arrive'), end=el('depart'), rooms=el('rooms'), guests=el('guests');
       const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
       start.min=end.min=today;
@@ -60,7 +68,11 @@ const line = SITE.phones[0];
       }
       photo();
       let code='';
-      if(paid){
+      if(preview||desk){
+        el('testNote').hidden=false;
+        el('testNote').textContent=preview?'Pixel test only. Calls and messages are disabled.':'Desk test only. Quote LF-TEST to the team. Do not log as a lead.';
+        code='LF-TEST';
+      }else if(paid){
         const prefix=ad==='goa'?'G27G-':'G27H-', key='lf-'+prefix;
         try{code=sessionStorage.getItem(key)||''}catch{}
         if(!code.startsWith(prefix)||!/^G27[GH]-[A-F0-9]{6}$/.test(code)){
@@ -77,26 +89,54 @@ const line = SITE.phones[0];
       }
       dest.addEventListener('change',photo);
       for(const input of [dest,start,end,rooms,guests])input.addEventListener('input',()=>{el('warning').textContent=''});
-      // Track intent only. No ad SDK, guest data, reference or prefilled chat URL is sent as an event parameter.
+      // Separate intent from actual contacts and matched payments in the portal.
+      const opt=el('measure'), eligible=paid && !desk && location.hostname==='www.leisureflies.com' && navigator.globalPrivacyControl!==true;
+      let initialized=false;
+      function load(src){
+        const s=document.createElement('script');s.async=true;s.src=src;document.head.appendChild(s);
+      }
+      opt.checked=false;
+      el('choice').hidden=!eligible;
+      opt.addEventListener('change',()=>{
+        if(!eligible)return;
+        const allow=opt.checked && navigator.globalPrivacyControl!==true;
+        if(ga)window['ga-disable-'+ga]=!allow;
+        if(allow && !initialized){
+          if(!window.oaiq){
+            const queue=function(){queue.q.push(arguments)};queue.q=[];window.oaiq=queue;
+            load('https://bzrcdn.openai.com/sdk/oaiq.min.js');
+          }
+          window.oaiq('consent',false);
+          window.oaiq('init',{pixelId:'HYKg32dx3jYaB4koqGnH9Q',debug:preview});
+          initialized=true;
+          if(ga && !preview){
+            window.dataLayer=window.dataLayer||[];
+            window.gtag=function(){window.dataLayer.push(arguments)};
+            window.gtag('js',new Date());
+            window.gtag('config',ga,{allow_google_signals:false,allow_ad_personalization_signals:false,send_page_view:false});
+            load('https://www.googletagmanager.com/gtag/js?id='+ga);
+          }
+        }
+        if(initialized)window.oaiq('consent',allow);
+      });
       function intent(name){
-        if(!paid||!ga||!window.gtag)return;
-        window.gtag('event',name,{campaign_id:'ny27_hotels',ad_variant:ad,hotel_region:dest.value});
+        if(!initialized||!opt.checked||navigator.globalPrivacyControl===true)return;
+        try{window.oaiq('measure','custom',{type:'custom'},{custom_event_name:'hotel_'+name})}catch{}
+        if(!preview && ga && window.gtag)window.gtag('event',name,{campaign_id:'ny27_hotels',ad_variant:ad,hotel_region:dest.value});
       }
       el('chat').addEventListener('click',e=>{
         const invalid=(!start.value!==!end.value)||!start.validity.valid||!end.validity.valid||(start.value&&end.value<=start.value);
         if(invalid||!rooms.value||!guests.value||!rooms.validity.valid||!guests.validity.valid){
           e.preventDefault();el('warning').textContent=invalid?'Pick a future check-out after check-in, or leave both dates blank.':'Enter whole numbers for rooms (1–50) and guests (1–200).';return;
         }
-        window.open(compose(),'_blank','noopener,noreferrer');intent('whatsapp_click');
+        if(preview)el('testNote').textContent='WhatsApp test tap. No message sent.';
+        else window.open(compose(),'_blank','noopener,noreferrer');
+        intent('whatsapp_click');
       });
-      el('phone').addEventListener('click',()=>intent('phone_click'));
-      if(paid && ga && location.hostname==='www.leisureflies.com' && navigator.globalPrivacyControl!==true){
-        window.dataLayer=window.dataLayer||[];
-        window.gtag=function(){window.dataLayer.push(arguments)};
-        window.gtag('js',new Date());
-        window.gtag('config',ga,{allow_google_signals:false,allow_ad_personalization_signals:false,send_page_view:false});
-        const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+ga;document.head.appendChild(tag);
-      }
+      el('phone').addEventListener('click',e=>{
+        if(preview){e.preventDefault();el('testNote').textContent='Call test tap. No call placed.'}
+        intent('phone_click');
+      });
     })();
   </script>
 </body>
@@ -119,5 +159,9 @@ const line = SITE.phones[0];
   .chat{background:#07694e;color:white;width:100%;cursor:pointer;border:0;font-family:inherit;line-height:1.55}.phone{border:1px solid #0b6068;color:#0b6068}.action:hover{filter:brightness(.91)}
   .panel .ref{background:#edf8f7;padding:10px;border-radius:8px;text-align:center;margin:12px 0}.ref strong{white-space:nowrap;color:#073841}
   .panel .fine{font-size:13px;margin:14px 0 0}.fine a{text-decoration:underline}
+  #choice label{display:flex;align-items:center;gap:8px;font-weight:500}
+  #choice input{width:18px;height:18px;min-height:0;margin:0;accent-color:#07694e}
+  #choice details{margin:3px 0 0 26px;font-size:13px;color:#42616a}
+  #choice summary{cursor:pointer;text-decoration:underline}
   @media(max-width:780px){main{display:block}.panel{width:100%;padding:20px}.mast{padding:12px 0}.mast a{font-size:16px}.mast span{max-width:125px;font-size:12px;text-align:right}.intro{padding:24px 20px 18px}.intro p{font-size:15px}.scene:after{background:#03252b99}h1{font-size:34px;margin:6px 0}h2{font-size:24px}.fields{gap:9px}input{font-size:15px}}
 </style>
