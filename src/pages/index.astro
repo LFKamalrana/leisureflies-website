@@ -15,6 +15,23 @@ const schema = {
 };
 ---
 <Base title="Travel Agency in Chandigarh" description="LeisureFlies is an IATA-accredited travel agency in Sector 38-C, Chandigarh. Get a tailored quote for holiday packages, flights, hotels, cruises or visa assistance." schema={schema}>
+<aside id="new-year" aria-label="New Year hotel offers" hidden>
+  <div class="wrap ny-invite">
+    <div>
+      <strong>New Year 2027 hotel offers</strong>
+      <p>Kasauli, Shimla, Manali or Goa? Get hotel options and rates on WhatsApp.</p>
+    </div>
+    <div class="ny-join">
+      <a href="https://wa.me/919814710087?text=YES%2C%20I%20agree%20to%20receive%20travel%20offers%20on%20WhatsApp%20from%20LeisureFlies%20Travels%20Pvt%20Ltd.%20I%20can%20reply%20STOP%20at%20any%20time." target="_blank" rel="noopener noreferrer">Get offers on WhatsApp <span aria-hidden="true">↗</span></a>
+      <small>Press Send to join LeisureFlies travel offers. Reply STOP anytime.</small>
+    </div>
+  </div>
+</aside>
+<script is:inline>
+  if (Date.now() < Date.parse('2027-01-01T00:00:00+05:30')) {
+    document.getElementById('new-year').hidden = false;
+  }
+</script>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
@@ -194,6 +211,15 @@ const schema = {
 </section>
 </Base>
 <style>
+  #new-year{background:#0b4149;color:white;scroll-margin-top:96px}
+  .ny-invite{display:flex;align-items:center;justify-content:space-between;gap:16px 30px;padding-block:18px}
+  .ny-invite strong{font-family:var(--display);font-size:clamp(20px,2.2vw,28px);font-weight:600;color:#ffda82;line-height:1.12}
+  .ny-invite p{margin:5px 0 0;color:#fff;font-size:16px;line-height:1.4}
+  .ny-join{max-width:320px;text-align:center}
+  .ny-join a{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#075047;border-radius:28px;padding:11px 19px;font-weight:850;text-decoration:none;line-height:1.35}
+  .ny-join a:hover,.ny-join a:focus-visible{background:#ffda82}
+  .ny-join small{display:block;color:#e6f8f8;margin:7px auto 0;font-size:13px;line-height:1.35}
+  @media(max-width:760px){.ny-invite{flex-direction:column;text-align:center;gap:12px;padding-block:17px}.ny-invite p{font-size:15px}}
   .traveller-postcard{position:relative;background:#fff9ed;color:#174751;border:1px solid #e8d7ad}
   .postmark{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:800;margin-bottom:14px}
   .postmark span{display:block;width:56px;height:64px;overflow:hidden;background:#bdeff5;border:3px dashed #fff;border-radius:4px;box-shadow:0 0 0 1px #83b4a5;transform:rotate(-5deg)}
