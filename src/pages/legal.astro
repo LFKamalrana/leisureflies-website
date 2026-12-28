@@ -7,6 +7,8 @@ import { priceMatchConditions, priceMatchSteps } from '../data/priceMatch.js';
   <div class="wrap" style="max-width:820px;padding-block:clamp(24px,4vw,56px)">
     <h1 style="font-size:clamp(32px,4.8vw,52px)">{legal.title}</h1>
     <div class="prose">
+      <h2 id="whatsapp-offers">Optional WhatsApp travel offers</h2>
+      <p>LeisureFlies Travels Pvt Ltd uses +91 98147 10087 to send offers. Joining is optional and does not affect quotes or bookings. When you join, we record your number, choice, time and source to manage permission. Reply STOP to withdraw. For help, contact +91 98149 10087.</p>
       {(() => {
         const out = []; let list = [];
         const flush = () => { if (list.length) { out.push({ t: 'ul', items: list }); list = []; } };

@@ -22,8 +22,8 @@ const schema = {
       <p>Kasauli, Shimla, Manali or Goa? Get hotel options and rates on WhatsApp.</p>
     </div>
     <div class="ny-join">
-      <a href="https://wa.me/919814910087?text=YES%2C%20I%20agree%20to%20receive%20travel%20offers%20on%20WhatsApp%20from%20LeisureFlies%20Travels%20Pvt%20Ltd.%20I%20can%20reply%20STOP%20at%20any%20time." target="_blank" rel="noopener noreferrer">Get offers on WhatsApp <span aria-hidden="true">↗</span></a>
-      <small>Press Send to join LeisureFlies travel offers. Reply STOP anytime.</small>
+      <a href="https://wa.me/919814710087?text=YES%2C%20I%20agree%20to%20receive%20travel%20offers%20on%20WhatsApp%20from%20LeisureFlies%20Travels%20Pvt%20Ltd.%20I%20can%20reply%20STOP%20at%20any%20time." target="_blank" rel="noopener noreferrer">Get offers on WhatsApp <span aria-hidden="true">↗</span></a>
+      <small>Press Send to join. Reply STOP anytime. For quick replies, contact 9814910087.</small>
     </div>
   </div>
 </aside>
@@ -97,6 +97,7 @@ const schema = {
       <div class="field"><label for="when">When?</label><input id="when" type="text" placeholder="e.g. December"></div>
       <div class="field"><label for="who">Your name</label><input id="who" type="text" placeholder="Optional" autocomplete="name"></div>
       <button class="btn btn-wa" type="submit">Plan on WhatsApp</button>
+      <label class="full" style="grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;text-align:left;font:inherit;font-size:14px;line-height:1.5;letter-spacing:normal;text-transform:none;cursor:pointer;margin:6px 0"><input type="checkbox" id="lf-offers-planner" autocomplete="off" style="flex:0 0 18px;width:18px;height:18px;margin:2px 0 0;accent-color:#075e54"/><span>Yes, send me WhatsApp travel offers from LeisureFlies Travels Pvt Ltd (optional).<small style="display:block;font-size:13px;line-height:1.5">Press Send in WhatsApp to join from your own number. Offers come from +91 98147 10087. Reply STOP anytime.</small></span></label>
     </form>
   </div>
 </section>
@@ -244,6 +245,7 @@ const schema = {
     e.preventDefault();
     var d=document.getElementById('dest').value,t=document.getElementById('trav').value,w=document.getElementById('when').value.trim(),n=document.getElementById('who').value.trim();
     var m=(d?'Hi LeisureFlies, I would like a quote for '+d+'.':'Hi LeisureFlies, please help me choose a destination.')+(t?'\nTravellers: '+t:'')+(w?'\nTravel dates: '+w:'')+(n?'\nName: '+n:'');
-    window.open('https://wa.me/919814910087?text='+encodeURIComponent(m),'_blank','noopener');
+    var offers=document.getElementById('lf-offers-planner').checked;
+    window.open('https://wa.me/'+(offers?'919814710087':'919814910087')+'?text='+encodeURIComponent(m+(offers?'\n\n[LF-OFFERS:planner] YES, I agree to receive travel offers on WhatsApp from LeisureFlies Travels Pvt Ltd. I can reply STOP at any time.':'')),'_blank','noopener');
   });
 </script>

@@ -30,7 +30,8 @@ const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURICompo
           <div class="field"><label for="trav">Travellers</label><input id="trav" name="Travellers" type="number" min="1" placeholder="e.g. 2"></div>
           <div class="field"><label for="when">Travel dates</label><input id="when" name="Dates" placeholder="e.g. 10 to 17 December"></div>
           <div class="field full"><label for="msg">Anything else?</label><textarea id="msg" name="Message"></textarea></div>
-          <div class="full" style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-wa" type="submit">Send on WhatsApp</button><button class="btn btn-line" type="submit" value="email">Send by email instead</button></div><p class="note full">Your enquiry opens in WhatsApp or your email app, ready to send. Nothing is stored on this website.</p>
+          <label class="full" style="grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;text-align:left;font:inherit;font-size:14px;line-height:1.5;letter-spacing:normal;text-transform:none;cursor:pointer;margin:6px 0"><input type="checkbox" id="lf-offers-contact" autocomplete="off" style="flex:0 0 18px;width:18px;height:18px;margin:2px 0 0;accent-color:#075e54"/><span>Yes, send me WhatsApp travel offers from LeisureFlies Travels Pvt Ltd (optional).<small style="display:block;font-size:13px;line-height:1.5">Press Send in WhatsApp to join from your own number. Offers come from +91 98147 10087. Reply STOP anytime. Email alone does not sign you up.</small></span></label>
+          <div class="full" style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn btn-wa" type="submit">Send on WhatsApp</button><button class="btn btn-line" type="submit" value="email">Send by email instead</button></div><p class="note full">Your enquiry opens in WhatsApp or your email app, ready to send. Joining offers is optional. Your choice is recorded only after you send the WhatsApp message.</p>
         </div>
       </form>
     </div>
@@ -49,7 +50,8 @@ const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURICompo
       location.href='mailto:info@leisureflies.com?subject='+encodeURIComponent('Enquiry from leisureflies.com')+'&body='+encodeURIComponent(msg());
       return;
     }
-    window.open('https://wa.me/919814910087?text='+encodeURIComponent(msg()),'_blank','noopener');
+    var offers=document.getElementById('lf-offers-contact').checked;
+    window.open('https://wa.me/'+(offers?'919814710087':'919814910087')+'?text='+encodeURIComponent(msg()+(offers?'\n\n[LF-OFFERS:contact] YES, I agree to receive travel offers on WhatsApp from LeisureFlies Travels Pvt Ltd. I can reply STOP at any time.':'')),'_blank','noopener');
   });
 })();
 </script>

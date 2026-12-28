@@ -43,6 +43,7 @@ const line = SITE.phones[0];
           OpenAI and Google Analytics can use cookies, browser and ad identifiers and button taps to measure this ad. Google also receives the chosen destination. OpenAI may match hashed contact details if detected. We do not include your quote, travel dates or reference in these events. Uncheck to stop measurement here. Both buttons work either way.
         </details>
       </div>
+      <label class="full" style="grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;text-align:left;font:inherit;font-size:14px;line-height:1.5;letter-spacing:normal;text-transform:none;cursor:pointer;margin:6px 0"><input type="checkbox" id="lf-offers-newyear" autocomplete="off" style="flex:0 0 18px;width:18px;height:18px;margin:2px 0 0;accent-color:#075e54"/><span>Yes, send me WhatsApp travel offers from LeisureFlies Travels Pvt Ltd (optional).<small style="display:block;font-size:13px;line-height:1.5">Press Send in WhatsApp to join from your own number. Offers come from +91 98147 10087. Reply STOP anytime.</small></span></label>
       <p id="testNote" role="status" hidden></p>
       <button class="action chat" id="chat" type="button">Get a quote on WhatsApp ↗</button>
       <noscript><a href="https://wa.me/919814710087">Open WhatsApp without dates</a></noscript>
@@ -85,7 +86,7 @@ const line = SITE.phones[0];
         const dates=start.value&&end.value?start.value+' to '+end.value:'flexible dates';
         const msg=(code?'[WA '+code+'] ':'')+'Please check hotel options in '+dest.value+' for '+dates+
           '. Rooms: '+rooms.value+'. Guests: '+guests.value+'. Please include taxes, meals and any mandatory gala dinner charges.';
-        return 'https://wa.me/919814710087?text='+encodeURIComponent(msg);
+        return 'https://wa.me/919814710087?text='+encodeURIComponent(msg+(!preview&&!desk&&el('lf-offers-newyear').checked?'\n\n[LF-OFFERS:newyear] YES, I agree to receive travel offers on WhatsApp from LeisureFlies Travels Pvt Ltd. I can reply STOP at any time.':''));
       }
       dest.addEventListener('change',photo);
       for(const input of [dest,start,end,rooms,guests])input.addEventListener('input',()=>{el('warning').textContent=''});

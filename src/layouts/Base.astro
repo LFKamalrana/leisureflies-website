@@ -64,7 +64,7 @@ const active = (href) => path === href || path.startsWith(href + '/');
       </div>
       <div><h2>Call or WhatsApp</h2>{SITE.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</div>
       <div><h2>Write to us</h2><a href={`mailto:${SITE.email}`}>{SITE.email}</a><p style="padding:4px 0">Hours: {SITE.hours}</p><a href={SITE.facebook} target="_blank" rel="noopener">Facebook</a><a href={SITE.instagram} target="_blank" rel="noopener">Instagram</a><a href={SITE.google} target="_blank" rel="noopener">Google reviews</a></div>
-      <div><h2>Explore</h2>{NAV.map((n) => <a href={n.href}>{n.label}</a>)}<a href="/legal">Privacy &amp; terms</a></div>
+      <div><h2>Explore</h2>{NAV.map((n) => <a href={n.href}>{n.label}</a>)}<a href="https://wa.me/919814710087?text=YES%2C%20I%20agree%20to%20receive%20travel%20offers%20on%20WhatsApp%20from%20LeisureFlies%20Travels%20Pvt%20Ltd.%20I%20can%20reply%20STOP%20at%20any%20time." target="_blank" rel="noopener noreferrer">Join WhatsApp offers</a><a href="/legal">Privacy &amp; terms</a></div>
     </div>
     <div class="legal">© {new Date().getFullYear()} {SITE.legalName} · GST {SITE.gst} · IATA accredited travel agent</div>
   </div>
