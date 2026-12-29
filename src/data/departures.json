@@ -2984,44 +2984,6 @@
   },
   {
     "origin": "Chandigarh",
-    "destination": "Abu Dhabi",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "baggage": "30 kg + 7 kg",
-    "termsConfirmed": true,
-    "groups": [
-      {
-        "fare": 32500,
-        "dates": [
-          "2027-01-08"
-        ]
-      },
-      {
-        "fare": 26500,
-        "dates": [
-          "2027-01-19",
-          "2027-01-20",
-          "2027-01-21"
-        ]
-      },
-      {
-        "fare": 24500,
-        "dates": [
-          "2027-01-22",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-25",
-          "2027-01-26",
-          "2027-01-27",
-          "2027-01-28",
-          "2027-01-29",
-          "2027-01-30"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Chandigarh",
     "destination": "Rome",
     "airline": "Air India",
     "kind": "One way",
@@ -3048,8 +3010,6 @@
       {
         "fare": 46000,
         "dates": [
-          "2027-01-15",
-          "2027-01-17",
           "2027-01-18"
         ]
       }
@@ -3088,97 +3048,6 @@
   },
   {
     "origin": "Amritsar",
-    "destination": "Birmingham",
-    "airline": "Air India",
-    "kind": "One way",
-    "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 57000,
-        "dates": [
-          "2027-01-13",
-          "2027-01-22",
-          "2027-01-24",
-          "2027-01-27",
-          "2027-01-29"
-        ]
-      },
-      {
-        "fare": 52000,
-        "dates": [
-          "2027-02-03",
-          "2027-02-05",
-          "2027-02-07",
-          "2027-02-10",
-          "2027-02-12"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Amritsar",
-    "destination": "Dubai",
-    "airline": "Air India Express",
-    "kind": "One way",
-    "baggage": "30 kg + 7 kg",
-    "schedule": "IX 107 · ATQ 19:20 → DXB 22:25",
-    "termsConfirmed": true,
-    "groups": [
-      {
-        "fare": 40000,
-        "dates": [
-          "2027-01-01",
-          "2027-01-02",
-          "2027-01-03"
-        ]
-      },
-      {
-        "fare": 39300,
-        "dates": [
-          "2027-01-04",
-          "2027-01-05",
-          "2027-01-06"
-        ]
-      },
-      {
-        "fare": 35000,
-        "dates": [
-          "2027-01-07",
-          "2027-01-08"
-        ]
-      },
-      {
-        "fare": 32000,
-        "dates": [
-          "2027-01-09",
-          "2027-01-10",
-          "2027-01-11"
-        ]
-      },
-      {
-        "fare": 30500,
-        "dates": [
-          "2027-01-12",
-          "2027-01-13"
-        ]
-      },
-      {
-        "fare": 32500,
-        "dates": [
-          "2027-01-14",
-          "2027-01-15",
-          "2027-01-16",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-20"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Amritsar",
     "destination": "Kuala Lumpur",
     "airline": "AirAsia",
     "kind": "One way",
@@ -3187,30 +3056,35 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 11000,
+        "fare": 8000,
         "dates": [
-          "2027-01-01",
-          "2027-01-02",
+          "2027-01-01"
+        ]
+      },
+      {
+        "fare": 8500,
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      {
+        "fare": 9000,
+        "dates": [
           "2027-01-06",
           "2027-01-08"
         ]
       },
       {
-        "fare": 13000,
+        "fare": 12000,
         "dates": [
           "2027-01-09"
         ]
       },
       {
-        "fare": 17000,
+        "fare": 14000,
         "dates": [
           "2027-01-15",
-          "2027-01-16"
-        ]
-      },
-      {
-        "fare": 16500,
-        "dates": [
+          "2027-01-16",
           "2027-01-20",
           "2027-01-22",
           "2027-01-23",
@@ -3308,12 +3182,6 @@
         "dates": [
           "2027-01-10"
         ]
-      },
-      {
-        "fare": 68900,
-        "dates": [
-          "2027-01-14"
-        ]
       }
     ]
   },
@@ -3345,158 +3213,7 @@
       {
         "fare": 46000,
         "dates": [
-          "2027-01-15",
-          "2027-01-17",
           "2027-01-18"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Amritsar",
-    "destination": "Sharjah",
-    "airline": "Air India Express",
-    "kind": "One way",
-    "baggage": "30 kg + 7 kg",
-    "schedule": "IX 115 · ATQ 14:05 → SHJ 17:05",
-    "termsConfirmed": true,
-    "groups": [
-      {
-        "fare": 38000,
-        "dates": [
-          "2026-12-30",
-          "2026-12-31",
-          "2027-01-01",
-          "2027-01-04",
-          "2027-01-05",
-          "2027-01-06",
-          "2027-01-07"
-        ]
-      },
-      {
-        "fare": 40500,
-        "dates": [
-          "2027-01-02",
-          "2027-01-03"
-        ]
-      },
-      {
-        "fare": 33500,
-        "dates": [
-          "2027-01-08",
-          "2027-01-09"
-        ]
-      },
-      {
-        "fare": 31500,
-        "dates": [
-          "2027-01-10",
-          "2027-01-11",
-          "2027-01-12"
-        ]
-      },
-      {
-        "fare": 30500,
-        "dates": [
-          "2027-01-13",
-          "2027-01-14",
-          "2027-01-15",
-          "2027-01-16",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-20"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Amritsar",
-    "destination": "Sharjah",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "baggage": "30 kg + 7 kg",
-    "schedule": "6E 1427 · ATQ 11:55 → SHJ 14:50",
-    "termsConfirmed": true,
-    "groups": [
-      {
-        "fare": 38000,
-        "dates": [
-          "2027-01-01",
-          "2027-01-04",
-          "2027-01-05"
-        ]
-      },
-      {
-        "fare": 37000,
-        "dates": [
-          "2027-01-06"
-        ]
-      },
-      {
-        "fare": 33500,
-        "dates": [
-          "2027-01-08",
-          "2027-01-09"
-        ]
-      },
-      {
-        "fare": 31300,
-        "dates": [
-          "2027-01-10",
-          "2027-01-11",
-          "2027-01-12"
-        ]
-      },
-      {
-        "fare": 32300,
-        "dates": [
-          "2027-01-15"
-        ]
-      },
-      {
-        "fare": 30500,
-        "dates": [
-          "2027-01-16",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-20"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Amritsar",
-    "destination": "Toronto",
-    "airline": "Qatar Airways",
-    "kind": "One way",
-    "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 91500,
-        "dates": [
-          "2027-01-22",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-28",
-          "2027-01-30",
-          "2027-01-31"
-        ]
-      },
-      {
-        "fare": 88500,
-        "dates": [
-          "2027-02-03",
-          "2027-02-04"
-        ]
-      },
-      {
-        "fare": 89500,
-        "dates": [
-          "2027-02-06",
-          "2027-02-07"
         ]
       }
     ]
@@ -3567,23 +3284,6 @@
     ]
   },
   {
-    "origin": "Amritsar",
-    "destination": "Toronto",
-    "airline": "Qatar Airways",
-    "kind": "One way",
-    "baggage": "46 kg + 7 kg",
-    "schedule": "ATQ 04:10 → DOH 06:00 · DOH 08:30 → YYZ 14:30",
-    "termsConfirmed": true,
-    "groups": [
-      {
-        "fare": 92000,
-        "dates": [
-          "2027-01-29"
-        ]
-      }
-    ]
-  },
-  {
     "origin": "Auckland",
     "destination": "Delhi",
     "airline": "Singapore Airlines",
@@ -3642,60 +3342,6 @@
     "originTimeZone": "Asia/Bangkok"
   },
   {
-    "origin": "Bari",
-    "destination": "Delhi",
-    "airline": "ITA Airways",
-    "kind": "One way",
-    "baggage": "2 pieces",
-    "schedule": "BRI → FCO → DEL",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 63000,
-        "dates": [
-          "2026-12-29"
-        ]
-      }
-    ],
-    "originTimeZone": "Europe/Rome"
-  },
-  {
-    "origin": "Bologna",
-    "destination": "Delhi",
-    "airline": "ITA Airways",
-    "kind": "One way",
-    "baggage": "2 pieces",
-    "schedule": "BLQ → FCO → DEL",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 63000,
-        "dates": [
-          "2026-12-29"
-        ]
-      }
-    ],
-    "originTimeZone": "Europe/Rome"
-  },
-  {
-    "origin": "Brindisi",
-    "destination": "Delhi",
-    "airline": "ITA Airways",
-    "kind": "One way",
-    "baggage": "2 pieces",
-    "schedule": "BDS → FCO → DEL",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 63000,
-        "dates": [
-          "2026-12-29"
-        ]
-      }
-    ],
-    "originTimeZone": "Europe/Rome"
-  },
-  {
     "origin": "Delhi",
     "destination": "Adelaide",
     "airline": "Singapore Airlines",
@@ -3721,12 +3367,6 @@
     "schedule": "SQ 401 · SQ 285",
     "termsConfirmed": true,
     "groups": [
-      {
-        "fare": 111000,
-        "dates": [
-          "2027-01-19"
-        ]
-      },
       {
         "fare": 101000,
         "dates": [
@@ -3770,8 +3410,7 @@
       {
         "fare": 24900,
         "dates": [
-          "2027-01-09",
-          "2027-01-18"
+          "2027-01-09"
         ]
       },
       {
@@ -3780,7 +3419,18 @@
           "2027-01-16",
           "2027-01-17",
           "2027-01-23",
-          "2027-01-24",
+          "2027-01-24"
+        ]
+      },
+      {
+        "fare": 24400,
+        "dates": [
+          "2027-01-18"
+        ]
+      },
+      {
+        "fare": 25400,
+        "dates": [
           "2027-01-25"
         ]
       }
@@ -3985,25 +3635,25 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 38000,
+        "fare": 37000,
         "dates": [
           "2027-01-04"
         ]
       },
       {
-        "fare": 37000,
+        "fare": 36000,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 36000,
+        "fare": 35000,
         "dates": [
           "2027-01-06"
         ]
       },
       {
-        "fare": 33400,
+        "fare": 32400,
         "dates": [
           "2027-01-07",
           "2027-01-08",
@@ -4044,31 +3694,25 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 32900,
-        "dates": [
-          "2027-01-01"
-        ]
-      },
-      {
-        "fare": 38000,
+        "fare": 37000,
         "dates": [
           "2027-01-04"
         ]
       },
       {
-        "fare": 37000,
+        "fare": 36000,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 36000,
+        "fare": 35000,
         "dates": [
           "2027-01-06"
         ]
       },
       {
-        "fare": 33400,
+        "fare": 32400,
         "dates": [
           "2027-01-07",
           "2027-01-08",
@@ -4109,32 +3753,25 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 32900,
-        "dates": [
-          "2027-01-01"
-        ]
-      },
-      {
-        "fare": 38000,
-        "dates": [
-          "2027-01-02",
-          "2027-01-04"
-        ]
-      },
-      {
         "fare": 37000,
         "dates": [
-          "2027-01-05"
+          "2027-01-04"
         ]
       },
       {
         "fare": 36000,
         "dates": [
+          "2027-01-05"
+        ]
+      },
+      {
+        "fare": 35000,
+        "dates": [
           "2027-01-06"
         ]
       },
       {
-        "fare": 33400,
+        "fare": 32400,
         "dates": [
           "2027-01-07",
           "2027-01-08",
@@ -4167,6 +3804,70 @@
   },
   {
     "origin": "Delhi",
+    "destination": "Kuala Lumpur",
+    "airline": "Batik Air",
+    "kind": "One way",
+    "baggage": "20 kg + 7 kg",
+    "termsConfirmed": false,
+    "groups": [
+      {
+        "fare": 17000,
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      {
+        "fare": 17920,
+        "dates": [
+          "2027-01-06",
+          "2027-01-10"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Delhi",
+    "destination": "Kuwait",
+    "airline": "Jazeera Airways",
+    "kind": "One way",
+    "baggage": "20 kg + 7 kg",
+    "termsConfirmed": false,
+    "groups": [
+      {
+        "fare": 30000,
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      {
+        "fare": 29000,
+        "dates": [
+          "2027-01-08"
+        ]
+      },
+      {
+        "fare": 25000,
+        "dates": [
+          "2027-01-13",
+          "2027-01-19"
+        ]
+      },
+      {
+        "fare": 26420,
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 24000,
+        "dates": [
+          "2027-01-29"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Delhi",
     "destination": "Kuwait",
     "airline": "Jazeera Airways",
     "kind": "One way",
@@ -4187,32 +3888,6 @@
           "2027-01-24",
           "2027-01-26",
           "2027-01-31"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Delhi",
-    "destination": "Kuwait",
-    "airline": "Jazeera Airways",
-    "kind": "One way",
-    "baggage": "20 kg + 7 kg",
-    "schedule": "J9 410 · DEL 07:25 → KWI 10:00",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 28200,
-        "dates": [
-          "2026-12-30",
-          "2027-01-03",
-          "2027-01-08"
-        ]
-      },
-      {
-        "fare": 25000,
-        "dates": [
-          "2027-01-13",
-          "2027-01-19"
         ]
       }
     ]
@@ -4279,90 +3954,6 @@
     "destination": "London",
     "airline": "Virgin Atlantic",
     "kind": "One way",
-    "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "note": "March dates available on request.",
-    "groups": [
-      {
-        "fare": 64000,
-        "dates": [
-          "2027-01-07"
-        ]
-      },
-      {
-        "fare": 65000,
-        "dates": [
-          "2027-01-09"
-        ]
-      },
-      {
-        "fare": 60000,
-        "dates": [
-          "2027-01-10"
-        ]
-      },
-      {
-        "fare": 56000,
-        "dates": [
-          "2027-01-11"
-        ]
-      },
-      {
-        "fare": 54000,
-        "dates": [
-          "2027-01-15"
-        ]
-      },
-      {
-        "fare": 47000,
-        "dates": [
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-22",
-          "2027-01-25",
-          "2027-01-29",
-          "2027-01-30"
-        ]
-      },
-      {
-        "fare": 39000,
-        "dates": [
-          "2027-02-01",
-          "2027-02-03",
-          "2027-02-05",
-          "2027-02-08",
-          "2027-02-09",
-          "2027-02-10",
-          "2027-02-11",
-          "2027-02-12",
-          "2027-02-13",
-          "2027-02-14",
-          "2027-02-15"
-        ]
-      },
-      {
-        "fare": 40000,
-        "dates": [
-          "2027-02-16",
-          "2027-02-17",
-          "2027-02-18",
-          "2027-02-19",
-          "2027-02-20",
-          "2027-02-21",
-          "2027-02-22",
-          "2027-02-23",
-          "2027-02-24",
-          "2027-02-25",
-          "2027-02-26"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Delhi",
-    "destination": "London",
-    "airline": "Virgin Atlantic",
-    "kind": "One way",
     "baggage": "2 pieces + 7 kg",
     "schedule": "DEL 04:55 → LHR 09:30",
     "termsConfirmed": true,
@@ -4390,88 +3981,20 @@
     "airline": "Air India",
     "kind": "One way",
     "baggage": "30 kg + 7 kg",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 50000,
-        "dates": [
-          "2027-03-01"
-        ]
-      },
-      {
-        "fare": 47000,
-        "dates": [
-          "2027-03-02",
-          "2027-03-03",
-          "2027-03-04",
-          "2027-03-05",
-          "2027-03-07",
-          "2027-03-08",
-          "2027-03-09",
-          "2027-03-10",
-          "2027-03-11",
-          "2027-03-12",
-          "2027-03-13",
-          "2027-03-14",
-          "2027-03-15",
-          "2027-03-19",
-          "2027-03-20",
-          "2027-03-26",
-          "2027-03-27"
-        ]
-      },
-      {
-        "fare": 48000,
-        "dates": [
-          "2027-03-06"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Delhi",
-    "destination": "Melbourne",
-    "airline": "Air India",
-    "kind": "One way",
-    "baggage": "30 kg + 7 kg",
     "schedule": "DEL 02:35 → MEL 20:20",
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 56000,
+        "fare": 71000,
         "dates": [
-          "2027-01-02"
-        ]
-      },
-      {
-        "fare": 61000,
-        "dates": [
-          "2027-01-03"
-        ]
-      },
-      {
-        "fare": 64000,
-        "dates": [
-          "2027-01-04"
-        ]
-      },
-      {
-        "fare": 67000,
-        "dates": [
+          "2027-01-04",
           "2027-01-05"
-        ]
-      },
-      {
-        "fare": 70000,
-        "dates": [
-          "2027-01-06"
         ]
       },
       {
         "fare": 79000,
         "dates": [
           "2027-01-07",
-          "2027-01-08",
           "2027-01-12",
           "2027-01-13",
           "2027-01-18"
@@ -4481,7 +4004,6 @@
         "fare": 84000,
         "dates": [
           "2027-01-09",
-          "2027-01-10",
           "2027-01-11",
           "2027-01-15",
           "2027-01-17",
@@ -4496,18 +4018,39 @@
   },
   {
     "origin": "Delhi",
+    "destination": "Melbourne",
+    "airline": "Batik Air",
+    "kind": "One way",
+    "termsConfirmed": false,
+    "groups": [
+      {
+        "fare": 61000,
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "fare": 55000,
+        "dates": [
+          "2027-01-25"
+        ]
+      },
+      {
+        "fare": 53000,
+        "dates": [
+          "2027-01-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Delhi",
     "destination": "Milan",
     "airline": "Air India",
     "kind": "One way",
     "baggage": "2 pieces",
     "termsConfirmed": false,
     "groups": [
-      {
-        "fare": 66000,
-        "dates": [
-          "2027-01-12"
-        ]
-      },
       {
         "fare": 59000,
         "dates": [
@@ -4543,6 +4086,7 @@
     "destination": "Milan",
     "airline": "Qatar Airways",
     "kind": "One way",
+    "baggage": "35 kg",
     "schedule": "QR 571 · QR 117",
     "termsConfirmed": false,
     "groups": [
@@ -4567,13 +4111,12 @@
       {
         "fare": 19000,
         "dates": [
-          "2027-01-16"
+          "2027-01-26"
         ]
       },
       {
         "fare": 19500,
         "dates": [
-          "2027-01-26",
           "2027-02-02",
           "2027-02-06",
           "2027-02-10",
@@ -4611,21 +4154,51 @@
           "2027-01-25",
           "2027-01-27",
           "2027-01-29",
-          "2027-02-01",
-          "2027-02-03",
           "2027-02-05",
           "2027-02-08",
           "2027-02-10",
-          "2027-02-12",
-          "2027-02-15"
+          "2027-02-12"
         ]
       },
       {
         "fare": 39000,
         "dates": [
-          "2027-01-15",
-          "2027-01-17",
           "2027-01-18"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Delhi",
+    "destination": "Rome",
+    "airline": "Air India",
+    "kind": "One way",
+    "baggage": "2 × 23 kg + 7 kg",
+    "termsConfirmed": false,
+    "groups": [
+      {
+        "fare": 38000,
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 35000,
+        "dates": [
+          "2027-01-24",
+          "2027-02-01",
+          "2027-02-03",
+          "2027-02-07",
+          "2027-02-15",
+          "2027-02-22"
+        ]
+      },
+      {
+        "fare": 36000,
+        "dates": [
+          "2027-03-07",
+          "2027-03-14",
+          "2027-03-21"
         ]
       }
     ]
@@ -4640,42 +4213,33 @@
     "note": "Additional sectors available on request.",
     "groups": [
       {
-        "fare": 45000,
+        "fare": 54000,
         "dates": [
-          "2027-01-03"
+          "2027-01-03",
+          "2027-01-04"
         ]
       },
       {
-        "fare": 50000,
+        "fare": 53000,
         "dates": [
-          "2027-01-04",
-          "2027-01-06",
-          "2027-01-07",
-          "2027-01-08",
-          "2027-01-09",
-          "2027-01-10",
-          "2027-01-11",
-          "2027-01-12",
-          "2027-01-13",
-          "2027-01-14",
-          "2027-01-15"
+          "2027-01-08"
         ]
       },
       {
-        "fare": 42000,
+        "fare": 51000,
         "dates": [
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-20",
+          "2027-01-13"
+        ]
+      },
+      {
+        "fare": 46000,
+        "dates": [
           "2027-01-21"
         ]
       },
       {
-        "fare": 35000,
+        "fare": 36000,
         "dates": [
-          "2027-01-22",
-          "2027-01-23",
           "2027-01-24",
           "2027-01-25",
           "2027-01-26",
@@ -4700,23 +4264,28 @@
           "2027-02-14",
           "2027-02-15"
         ]
+      }
+    ]
+  },
+  {
+    "origin": "Delhi",
+    "destination": "Sharjah",
+    "airline": "Air Arabia",
+    "kind": "One way",
+    "baggage": "20 kg + 7 kg",
+    "schedule": "DEL 18:20 → SHJ 20:50",
+    "termsConfirmed": true,
+    "groups": [
+      {
+        "fare": 26400,
+        "dates": [
+          "2027-01-20"
+        ]
       },
       {
-        "fare": 39000,
+        "fare": 25400,
         "dates": [
-          "2027-02-16",
-          "2027-02-17",
-          "2027-02-18",
-          "2027-02-19",
-          "2027-02-20",
-          "2027-02-21",
-          "2027-02-22",
-          "2027-02-23",
-          "2027-02-24",
-          "2027-02-25",
-          "2027-02-26",
-          "2027-02-27",
-          "2027-02-28"
+          "2027-01-22"
         ]
       }
     ]
@@ -4783,7 +4352,7 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 76000,
+        "fare": 74000,
         "dates": [
           "2027-02-10",
           "2027-02-11",
@@ -4822,56 +4391,6 @@
           "2027-03-23",
           "2027-03-24",
           "2027-03-29"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Delhi",
-    "destination": "Toronto",
-    "airline": "Qatar Airways",
-    "kind": "One way",
-    "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 86500,
-        "dates": [
-          "2027-01-15",
-          "2027-01-16",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-19",
-          "2027-01-22",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-25",
-          "2027-01-27",
-          "2027-01-30",
-          "2027-01-31",
-          "2027-02-01",
-          "2027-02-02",
-          "2027-02-03",
-          "2027-02-05",
-          "2027-02-12",
-          "2027-02-13",
-          "2027-02-15",
-          "2027-02-19",
-          "2027-02-20",
-          "2027-02-21",
-          "2027-02-25",
-          "2027-02-26",
-          "2027-02-27",
-          "2027-02-28"
-        ]
-      },
-      {
-        "fare": 94500,
-        "dates": [
-          "2027-03-01",
-          "2027-03-02",
-          "2027-03-03",
-          "2027-03-06"
         ]
       }
     ]
@@ -4954,17 +4473,22 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 15000,
+        "fare": 13000,
         "dates": [
           "2027-01-01",
-          "2027-01-02",
-          "2027-01-06"
+          "2027-01-02"
         ]
       },
       {
-        "fare": 14000,
+        "fare": 12000,
         "dates": [
           "2027-01-04"
+        ]
+      },
+      {
+        "fare": 15000,
+        "dates": [
+          "2027-01-06"
         ]
       },
       {
@@ -4976,7 +4500,6 @@
       {
         "fare": 19000,
         "dates": [
-          "2027-01-11",
           "2027-01-13",
           "2027-01-15",
           "2027-01-20"
@@ -5050,12 +4573,6 @@
     "termsConfirmed": false,
     "groups": [
       {
-        "fare": 69000,
-        "dates": [
-          "2026-12-31"
-        ]
-      },
-      {
         "fare": 59000,
         "dates": [
           "2027-01-07",
@@ -5085,24 +4602,6 @@
           "2027-01-26",
           "2027-01-28",
           "2027-01-29"
-        ]
-      }
-    ],
-    "originTimeZone": "Europe/Rome"
-  },
-  {
-    "origin": "Milan",
-    "destination": "Delhi",
-    "airline": "ITA Airways",
-    "kind": "One way",
-    "baggage": "2 pieces",
-    "schedule": "LIN → FCO → DEL",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 63000,
-        "dates": [
-          "2026-12-29"
         ]
       }
     ],
@@ -5189,71 +4688,18 @@
     "airline": "ITA Airways",
     "kind": "One way",
     "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "note": "March dates available on request.",
+    "termsConfirmed": true,
     "groups": [
-      {
-        "fare": 58000,
-        "dates": [
-          "2026-12-29"
-        ]
-      },
       {
         "fare": 61000,
         "dates": [
-          "2026-12-30"
+          "2026-12-31"
         ]
       },
       {
-        "fare": 59111,
+        "fare": 56000,
         "dates": [
-          "2026-12-31",
-          "2027-01-01"
-        ]
-      },
-      {
-        "fare": 66437,
-        "dates": [
-          "2027-01-03",
-          "2027-01-06"
-        ]
-      },
-      {
-        "fare": 66357,
-        "dates": [
-          "2027-01-04"
-        ]
-      },
-      {
-        "fare": 62251,
-        "dates": [
-          "2027-01-05",
-          "2027-01-08",
           "2027-01-09"
-        ]
-      },
-      {
-        "fare": 53000,
-        "dates": [
-          "2027-01-07"
-        ]
-      },
-      {
-        "fare": 48835,
-        "dates": [
-          "2027-01-10"
-        ]
-      },
-      {
-        "fare": 42100,
-        "dates": [
-          "2027-01-11",
-          "2027-01-12",
-          "2027-01-13",
-          "2027-01-14",
-          "2027-01-15",
-          "2027-01-16",
-          "2027-01-18"
         ]
       },
       {
@@ -5276,14 +4722,6 @@
           "2027-02-01",
           "2027-02-02",
           "2027-02-03",
-          "2027-02-13",
-          "2027-02-14",
-          "2027-02-15"
-        ]
-      },
-      {
-        "fare": 41240,
-        "dates": [
           "2027-02-04",
           "2027-02-05",
           "2027-02-06",
@@ -5292,59 +4730,31 @@
           "2027-02-09",
           "2027-02-10",
           "2027-02-11",
-          "2027-02-12"
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15"
         ]
       }
     ],
     "originTimeZone": "Europe/Rome"
   },
   {
-    "origin": "Sharjah",
-    "destination": "Amritsar",
-    "airline": "IndiGo",
+    "origin": "Rome",
+    "destination": "Delhi",
+    "airline": "ITA Airways",
     "kind": "One way",
-    "baggage": "30 kg + 7 kg",
-    "schedule": "6E 1428 · SHJ 15:50 → ATQ 21:00",
+    "baggage": "2 pieces",
     "termsConfirmed": false,
     "groups": [
       {
-        "fare": 24500,
+        "fare": 59000,
         "dates": [
-          "2027-01-13"
-        ]
-      },
-      {
-        "fare": 22800,
-        "dates": [
-          "2027-01-14",
-          "2027-01-15"
-        ]
-      },
-      {
-        "fare": 20900,
-        "dates": [
-          "2027-01-16",
-          "2027-01-26"
-        ]
-      },
-      {
-        "fare": 20000,
-        "dates": [
-          "2027-01-18"
-        ]
-      },
-      {
-        "fare": 19500,
-        "dates": [
-          "2027-01-22",
-          "2027-01-24",
-          "2027-01-27",
-          "2027-01-28",
-          "2027-01-29"
+          "2026-12-30"
         ]
       }
     ],
-    "originTimeZone": "Asia/Dubai"
+    "originTimeZone": "Europe/Rome"
   },
   {
     "origin": "Toronto",
@@ -5355,16 +4765,26 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 107000,
+        "fare": 87000,
         "dates": [
           "2026-12-31"
         ]
       },
       {
+        "fare": 92000,
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      {
+        "fare": 97000,
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      {
         "fare": 112000,
         "dates": [
-          "2027-01-01",
-          "2027-01-03",
           "2027-01-04"
         ]
       },
@@ -5410,7 +4830,7 @@
     "termsConfirmed": true,
     "groups": [
       {
-        "fare": 102000,
+        "fare": 87000,
         "dates": [
           "2027-01-01"
         ]
@@ -5438,29 +4858,6 @@
     "destination": "Delhi",
     "airline": "Turkish Airlines",
     "kind": "One way",
-    "baggage": "2 × 23 kg + 7 kg",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 86500,
-        "dates": [
-          "2027-01-16",
-          "2027-01-19",
-          "2027-01-20",
-          "2027-01-21",
-          "2027-01-23",
-          "2027-01-30",
-          "2027-01-31"
-        ]
-      }
-    ],
-    "originTimeZone": "America/Toronto"
-  },
-  {
-    "origin": "Toronto",
-    "destination": "Delhi",
-    "airline": "Turkish Airlines",
-    "kind": "One way",
     "baggage": "2 pieces + 7 kg",
     "termsConfirmed": true,
     "groups": [
@@ -5476,24 +4873,6 @@
     "originTimeZone": "America/Toronto"
   },
   {
-    "origin": "Venice",
-    "destination": "Delhi",
-    "airline": "ITA Airways",
-    "kind": "One way",
-    "baggage": "2 pieces",
-    "schedule": "VCE → FCO → DEL",
-    "termsConfirmed": false,
-    "groups": [
-      {
-        "fare": 63000,
-        "dates": [
-          "2026-12-29"
-        ]
-      }
-    ],
-    "originTimeZone": "Europe/Rome"
-  },
-  {
     "origin": "Amritsar",
     "destination": "Dubai",
     "airline": "Air India Express",
@@ -5504,6 +4883,18 @@
       {
         "fare": null,
         "dates": [
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-10",
+          "2027-01-11",
+          "2027-01-13",
+          "2027-01-14",
+          "2027-01-16",
+          "2027-01-17",
+          "2027-01-19",
+          "2027-01-20",
           "2027-01-22",
           "2027-01-23",
           "2027-01-24",
@@ -5528,6 +4919,18 @@
       {
         "fare": null,
         "dates": [
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-11",
+          "2027-01-12",
+          "2027-01-13",
+          "2027-01-14",
+          "2027-01-16",
+          "2027-01-17",
+          "2027-01-18",
+          "2027-01-19",
           "2027-01-21",
           "2027-01-22",
           "2027-01-23",
@@ -5554,7 +4957,13 @@
       {
         "fare": null,
         "dates": [
-          "2027-01-02"
+          "2027-01-14",
+          "2027-01-15",
+          "2027-01-18",
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-22",
+          "2027-01-23"
         ]
       }
     ]
@@ -5575,65 +4984,5 @@
         ]
       }
     ]
-  },
-  {
-    "origin": "Australia",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
-  },
-  {
-    "origin": "Canada",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
-  },
-  {
-    "origin": "Europe",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
-  },
-  {
-    "origin": "London",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
-  },
-  {
-    "origin": "New Zealand",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
-  },
-  {
-    "origin": "USA",
-    "destination": "Delhi",
-    "airline": "Airline on request",
-    "kind": "One way",
-    "termsConfirmed": false,
-    "note": "Ask about return flights and connecting sectors.",
-    "datesOnRequest": true,
-    "groups": []
   }
 ]
