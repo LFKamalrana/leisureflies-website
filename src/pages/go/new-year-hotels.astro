@@ -58,14 +58,14 @@ const line = SITE.phones[0];
       const ad=q.get('utm_content'), source=q.get('utm_source');
       const campaign=q.get('utm_medium')==='cpc' && q.get('utm_campaign')==='ny27_hotels';
       const gpt=campaign && source==='chatgpt' && ['himachal','goa'].includes(ad);
-      const google=campaign && source==='google' && ['kasauli','shimla'].includes(ad);
+      const google=campaign && source==='google' && ['kasauli','shimla','hills'].includes(ad);
       const paid=gpt||google, lastMinute=google||(gpt && ad==='himachal' && q.get('utm_term')==='last_minute');
       const preview=paid && q.get('check')==='preview', desk=q.get('check')==='desk';
       const dest=el('where'), start=el('arrive'), end=el('depart'), rooms=el('rooms'), guests=el('guests');
       const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
       start.min=end.min=today;
       if(ad==='goa')dest.value='Goa';
-      if(google && ad==='shimla')dest.value='Shimla';
+      if(google && (ad==='shimla'||/\bshimla\b/i.test(q.get('utm_term')||'')))dest.value='Shimla';
       if(lastMinute){
         for(const option of Array.from(dest.options)){
           if(!['Kasauli','Shimla'].includes(option.value))option.remove();
@@ -75,7 +75,7 @@ const line = SITE.phones[0];
       function photo(){
         const goa=dest.value==='Goa';
         el('place').src=goa?'/img/hero-goa.jpg':'/img/hero-himachal.jpg';
-        el('headline').textContent=(today<='2027-01-01'?'New Year hotels in ':'Hotel stays in ')+(lastMinute?dest.value:(goa?'Goa':'Himachal'));
+        el('headline').textContent=(today<='2027-01-01'?'New Year hotels in ':'Hotel stays in ')+(lastMinute?'Kasauli & Shimla':(goa?'Goa':'Himachal'));
       }
       photo();
       let code='';
@@ -83,8 +83,9 @@ const line = SITE.phones[0];
         el('testNote').hidden=false;
         el('testNote').textContent=preview?'Pixel test only. Calls and messages are disabled.':'Desk test only. Quote LF-TEST to the team. Do not log as a lead.';
         code='LF-TEST';
-      }else if(paid){
-        const prefix=google?(ad==='shimla'?'S27S-':'S27K-'):(ad==='goa'?'G27G-':'G27H-'), key='lf-'+prefix;
+      }else if(paid)updateReference();
+      function updateReference(){
+        const prefix=google?(dest.value==='Shimla'?'S27S-':'S27K-'):(ad==='goa'?'G27G-':'G27H-'), key='lf-'+prefix;
         try{code=sessionStorage.getItem(key)||''}catch{}
         if(!code.startsWith(prefix)||!/^(G27[GH]|S27[KS])-[A-F0-9]{6}$/.test(code)){
           code=prefix+Array.from(crypto.getRandomValues(new Uint8Array(3)),v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
@@ -98,7 +99,10 @@ const line = SITE.phones[0];
           '. Rooms: '+rooms.value+'. Guests: '+guests.value+'. Please include taxes, meals and any mandatory gala dinner charges.';
         return 'https://wa.me/919814710087?text='+encodeURIComponent(msg+(!preview&&!desk&&el('lf-offers-newyear').checked?'\n\n[LF-OFFERS:newyear] YES, I agree to receive travel offers on WhatsApp from LeisureFlies Travels Pvt Ltd. I can reply STOP at any time.':''));
       }
-      dest.addEventListener('change',photo);
+      dest.addEventListener('change',()=>{
+        photo();
+        if(google&&!preview&&!desk)updateReference();
+      });
       for(const input of [dest,start,end,rooms,guests])input.addEventListener('input',()=>{el('warning').textContent=''});
       // Separate intent from actual contacts and matched payments in the portal.
       const opt=el('measure'), eligible=paid && !desk && location.hostname==='www.leisureflies.com' && navigator.globalPrivacyControl!==true;
