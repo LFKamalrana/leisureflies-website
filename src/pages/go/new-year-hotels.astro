@@ -55,17 +55,27 @@ const line = SITE.phones[0];
   <script is:inline define:vars={{ga:TRACKING.ga4}}>
     (function(){
       const el=id=>document.getElementById(id), q=new URLSearchParams(location.search);
-      const ad=q.get('utm_content'), paid=q.get('utm_source')==='chatgpt' && q.get('utm_medium')==='cpc' &&
-        q.get('utm_campaign')==='ny27_hotels' && ['himachal','goa'].includes(ad);
+      const ad=q.get('utm_content'), source=q.get('utm_source');
+      const campaign=q.get('utm_medium')==='cpc' && q.get('utm_campaign')==='ny27_hotels';
+      const gpt=campaign && source==='chatgpt' && ['himachal','goa'].includes(ad);
+      const google=campaign && source==='google' && ['kasauli','shimla'].includes(ad);
+      const paid=gpt||google, lastMinute=google||(gpt && ad==='himachal' && q.get('utm_term')==='last_minute');
       const preview=paid && q.get('check')==='preview', desk=q.get('check')==='desk';
       const dest=el('where'), start=el('arrive'), end=el('depart'), rooms=el('rooms'), guests=el('guests');
       const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
       start.min=end.min=today;
       if(ad==='goa')dest.value='Goa';
+      if(google && ad==='shimla')dest.value='Shimla';
+      if(lastMinute){
+        for(const option of Array.from(dest.options)){
+          if(!['Kasauli','Shimla'].includes(option.value))option.remove();
+        }
+        document.title='New Year hotels in Kasauli and Shimla | LeisureFlies Travels';
+      }
       function photo(){
         const goa=dest.value==='Goa';
         el('place').src=goa?'/img/hero-goa.jpg':'/img/hero-himachal.jpg';
-        el('headline').textContent=(today<='2027-01-01'?'New Year hotels in ':'Hotel stays in ')+(goa?'Goa':'Himachal');
+        el('headline').textContent=(today<='2027-01-01'?'New Year hotels in ':'Hotel stays in ')+(lastMinute?dest.value:(goa?'Goa':'Himachal'));
       }
       photo();
       let code='';
@@ -74,9 +84,9 @@ const line = SITE.phones[0];
         el('testNote').textContent=preview?'Pixel test only. Calls and messages are disabled.':'Desk test only. Quote LF-TEST to the team. Do not log as a lead.';
         code='LF-TEST';
       }else if(paid){
-        const prefix=ad==='goa'?'G27G-':'G27H-', key='lf-'+prefix;
+        const prefix=google?(ad==='shimla'?'S27S-':'S27K-'):(ad==='goa'?'G27G-':'G27H-'), key='lf-'+prefix;
         try{code=sessionStorage.getItem(key)||''}catch{}
-        if(!code.startsWith(prefix)||!/^G27[GH]-[A-F0-9]{6}$/.test(code)){
+        if(!code.startsWith(prefix)||!/^(G27[GH]|S27[KS])-[A-F0-9]{6}$/.test(code)){
           code=prefix+Array.from(crypto.getRandomValues(new Uint8Array(3)),v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
           try{sessionStorage.setItem(key,code)}catch{}
         }
@@ -103,12 +113,14 @@ const line = SITE.phones[0];
         const allow=opt.checked && navigator.globalPrivacyControl!==true;
         if(ga)window['ga-disable-'+ga]=!allow;
         if(allow && !initialized){
-          if(!window.oaiq){
+          if(gpt && !window.oaiq){
             const queue=function(){queue.q.push(arguments)};queue.q=[];window.oaiq=queue;
             load('https://bzrcdn.openai.com/sdk/oaiq.min.js');
           }
-          window.oaiq('consent',false);
-          window.oaiq('init',{pixelId:'HYKg32dx3jYaB4koqGnH9Q',debug:preview});
+          if(gpt){
+            window.oaiq('consent',false);
+            window.oaiq('init',{pixelId:'HYKg32dx3jYaB4koqGnH9Q',debug:preview});
+          }
           initialized=true;
           if(ga && !preview){
             window.dataLayer=window.dataLayer||[];
@@ -118,11 +130,11 @@ const line = SITE.phones[0];
             load('https://www.googletagmanager.com/gtag/js?id='+ga);
           }
         }
-        if(initialized)window.oaiq('consent',allow);
+        if(gpt && initialized)window.oaiq('consent',allow);
       });
       function intent(name){
         if(!initialized||!opt.checked||navigator.globalPrivacyControl===true)return;
-        try{window.oaiq('measure','custom',{type:'custom'},{custom_event_name:'hotel_'+name})}catch{}
+        if(gpt)try{window.oaiq('measure','custom',{type:'custom'},{custom_event_name:'hotel_'+name})}catch{}
         if(!preview && ga && window.gtag)window.gtag('event',name,{campaign_id:'ny27_hotels',ad_variant:ad,hotel_region:dest.value});
       }
       el('chat').addEventListener('click',e=>{
