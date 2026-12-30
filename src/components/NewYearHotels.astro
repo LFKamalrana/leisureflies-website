@@ -1,0 +1,106 @@
+---
+import { SITE, wa } from '../data/site.js';
+
+const packages = [
+  { id: 'cassia-resorts', name: 'Cassia Resorts', price: '₹40,000', note: 'Jungle trail, kids’ activities and a DJ gala' },
+  { id: 'glenview-kasauli', name: 'Glenview Resort, Kasauli', price: '₹45,500', tax: '18% GST', note: 'Two nights for two with breakfast, dinner and a live band' },
+  { id: 'velmore', name: 'Velmore', price: '₹59,999', note: 'Two nights for two with a Sufi night, gala dinner and fireworks' },
+  { id: 'welcomhotel-mashobra', name: 'Welcomhotel, Mashobra', price: '₹60,000', note: 'Two nights for two with a gala dinner. Three nights from ₹80,000 plus taxes.' },
+  { id: 'rosetum', name: 'Rosetum · Himalayan Jashn', note: 'Poolside games, a bonfire and a midnight buffet' },
+];
+---
+<section id="new-year-hotels" aria-labelledby="hotel-title" hidden>
+  <div class="intro">
+    <div>
+      <h2 id="hotel-title">New Year 2027 hotel packages</h2>
+      <p>30 Dec 2026 – 1 Jan 2027 · Confirm check-in dates, availability and final prices with LeisureFlies.</p>
+    </div>
+    <a href="#departures-title">Skip to flight fares ↓</a>
+  </div>
+  <div class="numbers">
+    <strong>Call LeisureFlies</strong>
+    {SITE.phones.map(p => <a href={'tel:' + p.tel}>{p.label}</a>)}
+  </div>
+  <div class="stays">
+    {packages.map(({ id, name, price, tax, note }) => {
+      const src = '/img/new-year-2027/' + id + '.jpg';
+      const chat = wa('Hi LeisureFlies, please confirm availability and the total price for the New Year 2027 package at ' + name + '.');
+      return <article>
+        <button class="flyer" aria-label={'View full flyer for ' + name} aria-haspopup="dialog" aria-controls={id}>
+          <img src={src} alt="" />
+          <span>View flyer ↗</span>
+        </button>
+        <div class="info-stay">
+          <h3>{name}</h3>
+          <p class="rate">{price ? <>From {price} <small>+ {tax || 'taxes'}</small></> : 'Ask for rates'}</p>
+          <p class="plan">{note}</p>
+          <a class="chat" href={chat} target="_blank" rel="noopener" aria-label={'Ask LeisureFlies about ' + name + ' on WhatsApp'}>WhatsApp ↗</a>
+        </div>
+        <dialog id={id} aria-label={name + ' New Year 2027'}>
+          <form method="dialog">
+            <strong>{name}</strong>
+            <button type="submit">Close ×</button>
+          </form>
+          <a href={src} target="_blank" rel="noopener"><img loading="lazy" src={src} alt={name + ' package details. Open full-size flyer in a new tab.'}/></a>
+          <div class="numbers">
+            <a class="chat" href={chat} target="_blank" rel="noopener">WhatsApp LeisureFlies ↗</a>
+            {SITE.phones.map(p => <a href={'tel:' + p.tel}>{p.label}</a>)}
+          </div>
+        </dialog>
+      </article>;
+    })}
+  </div>
+</section>
+<script is:inline>
+  {
+    const hotels = document.getElementById('new-year-hotels');
+    if (Date.now() < Date.parse('2027-01-01T00:00:00+05:30')) {
+      hotels.hidden = false;
+      for (const button of hotels.querySelectorAll('.flyer')) {
+        button.addEventListener('click', () => document.getElementById(button.getAttribute('aria-controls')).showModal());
+      }
+    }
+  }
+</script>
+<style>
+  #new-year-hotels {padding:22px 0 0;scroll-margin-top:85px}
+  .intro,.numbers,form {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+  h2 {font-size:clamp(26px,3vw,36px)}
+  .intro p {margin-top:6px;color:var(--muted);font-size:15px}
+  a,button {font:800 15px var(--body);text-underline-offset:3px}
+  .numbers {justify-content:center;margin:16px 0;gap:0 26px;padding:6px 12px;background:#0b4149;color:white;border-radius:14px}
+  .numbers strong {color:#ffda82}
+  .numbers a {padding-block:10px;white-space:nowrap}
+  .stays {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  article {display:flex;flex-direction:column;border-radius:18px;background:var(--surface);box-shadow:var(--shadow);border:1px solid var(--line)}
+  button {border:0;cursor:pointer}
+  .flyer {background:var(--sky);position:relative;padding:0;border-radius:17px 17px 0 0;overflow:hidden}
+  .flyer img {width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+  .flyer span {position:absolute;right:9px;bottom:9px;border-radius:22px;background:#092e36;color:#fff;font-size:13px;padding:5px 10px}
+  .flyer:hover span {background:var(--sun);color:#3a2600}
+  .info-stay {padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+  h3 {font-size:20px}
+  .rate {font-size:16px;font-weight:900}
+  .plan {font-size:14px;color:var(--muted);line-height:1.4;margin-bottom:4px}
+  .chat {display:block;margin-top:auto;background:#cef7dc;color:#06472b;border-radius:22px;text-align:center;padding:10px 12px;text-decoration:none}
+  .chat:hover {background:#9af1ba}
+  dialog {width:min(840px,96vw);max-height:92dvh;padding:0;background:var(--surface);color:var(--ink);border:0;border-radius:18px;overscroll-behavior:contain}
+  dialog::backdrop {background:#001a22cd}
+  form {position:sticky;top:0;background:var(--surface);padding:8px 14px;flex-wrap:nowrap}
+  form button {white-space:nowrap;background:var(--sky);color:var(--ink);border-radius:24px;padding:10px 14px}
+  dialog img {width:100%}
+  dialog .numbers {position:sticky;bottom:0;margin:0;border-radius:0;gap:0 14px}
+  @media(max-width:1000px){.stays{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:740px){
+    .stays{grid-template-columns:1fr}
+    article{flex-direction:row}
+    .flyer{width:37%;flex:none;border-radius:17px 0 0 17px}
+    .flyer img{position:absolute;inset:0;height:100%;object-position:center top}
+    .flyer span{right:50%;transform:translateX(50%);white-space:nowrap}
+    .info-stay{padding:12px;gap:5px}
+    .numbers{gap:0 12px}
+    .numbers a,.numbers strong{font-size:14px}
+    dialog .numbers{position:static}
+  }
+  @media(max-width:350px){article{flex-direction:column}.flyer{width:100%;border-radius:17px 17px 0 0}.flyer img{position:static;height:auto}}
+</style>
