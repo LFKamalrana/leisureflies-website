@@ -5,7 +5,6 @@ import DestinationCard from '../components/DestinationCard.astro';
 import Offers from '../components/Offers.astro';
 import { priceMatchIntro, priceMatchSteps } from '../data/priceMatch.js';
 import { SITE, DEST, FEATURED, VISA_COUNTRIES, wa } from '../data/site.js';
-import team from '../data/team.json';
 const schema = {
   '@context': 'https://schema.org', '@type': 'TravelAgency', name: SITE.legalName, url: SITE.url,
   logo: SITE.url + '/logo.png', image: SITE.url + '/og-image.jpg', telephone: '+919814910087', email: SITE.email,
@@ -180,11 +179,11 @@ const schema = {
 
 <section id="about" style="background:var(--sky)">
   <div class="wrap about">
-    <a href="/about" class="mosaic" aria-label="Meet the LeisureFlies team">{team.slice(0, 4).map((m) => <img src={`/img/team/${m.photo}`} alt="LeisureFlies team member" loading="lazy" width="280" height="350" />)}</a>
+    <a href="/about" aria-label="Meet the LeisureFlies team"><img class="team-photo" src="/img/team/leisureflies-team.jpg" alt="The LeisureFlies Travels team" width="1280" height="960" loading="lazy" /></a>
     <div>
       <div class="eyebrow">About us</div>
-      <h2 style="margin-top:8px">Founded by someone who has worked inside the travel trade.</h2>
-      <p class="lead">Leisureflies Travels Private Limited was established in 2010 by Kamal Rana, who worked with brands such as MakeMyTrip India and Affordable Holidays London before starting out on his own. With a good team and years of experience, we have served more than 20,000 passengers. We focus on honest pricing, clear travel planning and good service from enquiry to return.</p>
+      <h2 style="margin-top:8px">Meet your travel team in Chandigarh.</h2>
+      <p class="lead">Since 2010, our team has helped more than 20,000 passengers plan their journeys. From comparing flight times to choosing a hotel near the places you want to visit, we help you work out the details before you book.</p>
       <div class="facts">
         <div class="fact"><span class="num">2010</span><small>Established</small></div>
         <div class="fact"><span class="num">20,000+</span><small>Passengers served</small></div>
