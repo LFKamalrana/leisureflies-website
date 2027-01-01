@@ -16,7 +16,7 @@
         ]
       },
       {
-        "fare": 8902.16,
+        "fare": 9070.64,
         "dates": [
           "2027-01-13"
         ]
@@ -34,13 +34,13 @@
         ]
       },
       {
-        "fare": 11628,
+        "fare": 11472,
         "dates": [
           "2027-01-23"
         ]
       },
       {
-        "fare": 10108.56,
+        "fare": 8993.68,
         "dates": [
           "2027-01-28"
         ]
@@ -103,7 +103,7 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 10895.84,
+        "fare": 11075.76,
         "dates": [
           "2027-01-23"
         ]
@@ -139,6 +139,12 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
+        "fare": 15254.48,
+        "dates": [
+          "2027-01-07"
+        ]
+      },
+      {
         "fare": 9340,
         "dates": [
           "2027-01-13"
@@ -151,13 +157,13 @@
         ]
       },
       {
-        "fare": 10638.96,
+        "fare": 11044.56,
         "dates": [
           "2027-01-23"
         ]
       },
       {
-        "fare": 10118.96,
+        "fare": 10311.36,
         "dates": [
           "2027-01-27"
         ]
@@ -175,13 +181,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 13968,
+        "fare": 13432.4,
         "dates": [
           "2027-01-08"
         ]
       },
       {
-        "fare": 9286.96,
+        "fare": 9462.72,
         "dates": [
           "2027-01-16"
         ]
@@ -209,6 +215,12 @@
         "dates": [
           "2027-01-28"
         ]
+      },
+      {
+        "fare": 10205.28,
+        "dates": [
+          "2027-01-30"
+        ]
       }
     ]
   },
@@ -226,7 +238,8 @@
       {
         "fare": 10273.92,
         "dates": [
-          "2027-01-28"
+          "2027-01-28",
+          "2027-01-30"
         ]
       },
       {
@@ -284,34 +297,34 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9808,
+        "fare": 9496,
         "dates": [
           "2027-01-04",
-          "2027-01-22"
+          "2027-01-07"
         ]
       },
       {
-        "fare": 9756,
+        "fare": 8768,
         "dates": [
-          "2027-01-05"
+          "2027-01-05",
+          "2027-01-12"
         ]
       },
       {
-        "fare": 9234.96,
+        "fare": 9132,
         "dates": [
           "2027-01-06"
         ]
       },
       {
-        "fare": 9326.48,
+        "fare": 9236,
         "dates": [
-          "2027-01-07"
+          "2027-01-08"
         ]
       },
       {
-        "fare": 9236,
+        "fare": 8941.68,
         "dates": [
-          "2027-01-08",
           "2027-01-09"
         ]
       },
@@ -333,12 +346,6 @@
         ]
       },
       {
-        "fare": 8768,
-        "dates": [
-          "2027-01-12"
-        ]
-      },
-      {
         "fare": 8092,
         "dates": [
           "2027-01-14",
@@ -357,11 +364,12 @@
         "fare": 8421.68,
         "dates": [
           "2027-01-16",
-          "2027-01-29"
+          "2027-01-29",
+          "2027-01-30"
         ]
       },
       {
-        "fare": 8716,
+        "fare": 8456,
         "dates": [
           "2027-01-19"
         ]
@@ -371,6 +379,12 @@
         "dates": [
           "2027-01-21",
           "2027-01-23"
+        ]
+      },
+      {
+        "fare": 9860,
+        "dates": [
+          "2027-01-22"
         ]
       },
       {
@@ -393,27 +407,25 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 9808,
+        "fare": 9600,
         "dates": [
           "2027-01-05",
-          "2027-01-07",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-21"
+          "2027-01-08",
+          "2027-01-24"
         ]
       },
       {
-        "fare": 9288,
+        "fare": 9496,
         "dates": [
           "2027-01-06",
-          "2027-01-09",
-          "2027-01-10"
+          "2027-01-07",
+          "2027-01-09"
         ]
       },
       {
-        "fare": 9704,
+        "fare": 9184,
         "dates": [
-          "2027-01-08"
+          "2027-01-10"
         ]
       },
       {
@@ -421,24 +433,42 @@
         "dates": [
           "2027-01-11",
           "2027-01-12",
+          "2027-01-15",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29"
+        ]
+      },
+      {
+        "fare": 8456,
+        "dates": [
           "2027-01-13",
           "2027-01-14",
-          "2027-01-15",
-          "2027-01-16"
+          "2027-01-16",
+          "2027-01-17",
+          "2027-01-18",
+          "2027-01-19",
+          "2027-01-26",
+          "2027-01-30"
+        ]
+      },
+      {
+        "fare": 9808,
+        "dates": [
+          "2027-01-21"
         ]
       },
       {
         "fare": 10328,
         "dates": [
-          "2027-01-19",
-          "2027-01-20",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-25",
-          "2027-01-26",
-          "2027-01-27",
-          "2027-01-28",
-          "2027-01-29"
+          "2027-01-23"
+        ]
+      },
+      {
+        "fare": 9288,
+        "dates": [
+          "2027-01-25"
         ]
       }
     ]
@@ -455,51 +485,82 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 10259.36,
+        "fare": 10140.8,
         "dates": [
           "2027-01-05",
-          "2027-01-07",
-          "2027-01-17",
-          "2027-01-18",
-          "2027-01-21"
-        ]
-      },
-      {
-        "fare": 9728.96,
-        "dates": [
-          "2027-01-06",
-          "2027-01-09",
-          "2027-01-10"
-        ]
-      },
-      {
-        "fare": 10153.28,
-        "dates": [
           "2027-01-08"
         ]
       },
       {
-        "fare": 9198.56,
+        "fare": 10033.68,
+        "dates": [
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-09"
+        ]
+      },
+      {
+        "fare": 9712.32,
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      {
+        "fare": 9283.84,
         "dates": [
           "2027-01-11",
-          "2027-01-12",
+          "2027-01-15",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29"
+        ]
+      },
+      {
+        "fare": 9026.96,
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "fare": 8962.48,
+        "dates": [
           "2027-01-13",
           "2027-01-14",
-          "2027-01-15",
+          "2027-01-17",
+          "2027-01-18",
+          "2027-01-26"
+        ]
+      },
+      {
+        "fare": 8714.96,
+        "dates": [
           "2027-01-16"
         ]
       },
       {
-        "fare": 10789.76,
+        "fare": 8695.2,
         "dates": [
           "2027-01-19",
-          "2027-01-20",
-          "2027-01-23",
-          "2027-01-24",
-          "2027-01-25",
-          "2027-01-26",
-          "2027-01-28",
-          "2027-01-29"
+          "2027-01-30"
+        ]
+      },
+      {
+        "fare": 10355.04,
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
+        "fare": 10890.64,
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      {
+        "fare": 9819.44,
+        "dates": [
+          "2027-01-25"
         ]
       }
     ]
@@ -515,7 +576,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 11622.8,
+        "fare": 11845.36,
         "dates": [
           "2027-01-23"
         ]
@@ -578,7 +639,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9259.92,
+        "fare": 9346.24,
         "dates": [
           "2027-01-09"
         ]
@@ -592,21 +653,26 @@
       {
         "fare": 10995.68,
         "dates": [
-          "2027-01-17",
-          "2027-01-20",
-          "2027-01-21"
+          "2027-01-17"
         ]
       },
       {
         "fare": 8506.96,
         "dates": [
-          "2027-01-18"
+          "2027-01-18",
+          "2027-01-20"
         ]
       },
       {
-        "fare": 8716,
+        "fare": 8402.96,
         "dates": [
           "2027-01-19"
+        ]
+      },
+      {
+        "fare": 9400.32,
+        "dates": [
+          "2027-01-21"
         ]
       },
       {
@@ -616,7 +682,7 @@
         ]
       },
       {
-        "fare": 10347.76,
+        "fare": 10544.32,
         "dates": [
           "2027-01-23"
         ]
@@ -628,14 +694,9 @@
         ]
       },
       {
-        "fare": 11387.76,
+        "fare": 11310.8,
         "dates": [
-          "2027-01-27"
-        ]
-      },
-      {
-        "fare": 11205.76,
-        "dates": [
+          "2027-01-27",
           "2027-01-28"
         ]
       }
@@ -651,12 +712,6 @@
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
-      {
-        "fare": 12668,
-        "dates": [
-          "2027-01-08"
-        ]
-      },
       {
         "fare": 10064.88,
         "dates": [
@@ -683,9 +738,15 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 11428.32,
+        "fare": 10648.32,
         "dates": [
           "2027-01-20"
+        ]
+      },
+      {
+        "fare": 10787.68,
+        "dates": [
+          "2027-01-30"
         ]
       }
     ]
@@ -701,12 +762,6 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 11108,
-        "dates": [
-          "2027-01-11"
-        ]
-      },
-      {
         "fare": 8508,
         "dates": [
           "2027-01-18",
@@ -714,23 +769,40 @@
         ]
       },
       {
-        "fare": 10995.68,
+        "fare": 8298.96,
         "dates": [
-          "2027-01-19",
-          "2027-01-24",
-          "2027-01-29"
+          "2027-01-19"
         ]
       },
       {
-        "fare": 11205.76,
+        "fare": 8641.12,
         "dates": [
           "2027-01-20"
         ]
       },
       {
-        "fare": 8668.16,
+        "fare": 10995.68,
+        "dates": [
+          "2027-01-24",
+          "2027-01-29"
+        ]
+      },
+      {
+        "fare": 8748.24,
         "dates": [
           "2027-01-25"
+        ]
+      },
+      {
+        "fare": 11362.8,
+        "dates": [
+          "2027-01-27"
+        ]
+      },
+      {
+        "fare": 11310.8,
+        "dates": [
+          "2027-01-30"
         ]
       }
     ]
@@ -747,13 +819,24 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
+        "fare": 8352,
+        "dates": [
+          "2027-01-20"
+        ]
+      },
+      {
+        "fare": 8404,
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
         "fare": 10891.68,
         "dates": [
-          "2027-01-20",
-          "2027-01-21",
           "2027-01-23",
           "2027-01-27",
-          "2027-01-28"
+          "2027-01-28",
+          "2027-01-30"
         ]
       },
       {
@@ -775,33 +858,33 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 13396,
-        "dates": [
-          "2027-01-04"
-        ]
-      },
-      {
-        "fare": 11480.32,
-        "dates": [
-          "2027-01-10"
-        ]
-      },
-      {
         "fare": 8716,
         "dates": [
           "2027-01-12"
         ]
       },
       {
-        "fare": 11628,
+        "fare": 11420,
         "dates": [
           "2027-01-13"
         ]
       },
       {
-        "fare": 9816.32,
+        "fare": 11755.92,
+        "dates": [
+          "2027-01-18"
+        ]
+      },
+      {
+        "fare": 8610.96,
         "dates": [
           "2027-01-19"
+        ]
+      },
+      {
+        "fare": 11255.68,
+        "dates": [
+          "2027-01-27"
         ]
       }
     ]
@@ -827,7 +910,8 @@
         "fare": 10787.68,
         "dates": [
           "2027-01-18",
-          "2027-01-27"
+          "2027-01-27",
+          "2027-01-30"
         ]
       }
     ]
@@ -843,7 +927,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9608.32,
+        "fare": 9440.88,
         "dates": [
           "2027-01-10"
         ]
@@ -861,7 +945,13 @@
         ]
       },
       {
-        "fare": 11205.76,
+        "fare": 10159.52,
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      {
+        "fare": 11310.8,
         "dates": [
           "2027-01-17",
           "2027-01-28"
@@ -890,6 +980,12 @@
         "dates": [
           "2027-01-26"
         ]
+      },
+      {
+        "fare": 11255.68,
+        "dates": [
+          "2027-01-27"
+        ]
       }
     ]
   },
@@ -911,7 +1007,7 @@
         ]
       },
       {
-        "fare": 10232.32,
+        "fare": 9296.32,
         "dates": [
           "2027-01-16"
         ]
@@ -920,10 +1016,15 @@
         "fare": 10787.68,
         "dates": [
           "2027-01-17",
-          "2027-01-20",
           "2027-01-27",
           "2027-01-28",
           "2027-01-29"
+        ]
+      },
+      {
+        "fare": 8820,
+        "dates": [
+          "2027-01-20"
         ]
       },
       {
@@ -945,20 +1046,25 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 8281.28,
+        "fare": 8173.12,
         "dates": [
-          "2027-01-06"
+          "2027-01-07"
+        ]
+      },
+      {
+        "fare": 7743.6,
+        "dates": [
+          "2027-01-08"
         ]
       },
       {
         "fare": 8495.52,
         "dates": [
-          "2027-01-07",
           "2027-01-10"
         ]
       },
       {
-        "fare": 12094.96,
+        "fare": 12558.8,
         "dates": [
           "2027-01-17"
         ]
@@ -967,6 +1073,18 @@
         "fare": 10490,
         "dates": [
           "2027-01-18"
+        ]
+      },
+      {
+        "fare": 9787.2,
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "fare": 8720.16,
+        "dates": [
+          "2027-01-27"
         ]
       }
     ]
@@ -1002,7 +1120,7 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 9728.96,
+        "fare": 9819.44,
         "dates": [
           "2027-01-26"
         ]
@@ -1036,6 +1154,25 @@
   {
     "origin": "Chandigarh",
     "destination": "Bangalore",
+    "airline": "Akasa Air",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "QP 1752 · IXC 17:55 → BLR 21:10",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 0 kg cabin",
+    "note": "Please confirm cabin baggage before booking.",
+    "groups": [
+      {
+        "fare": 9548,
+        "dates": [
+          "2027-01-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Chandigarh",
+    "destination": "Bangalore",
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
@@ -1044,13 +1181,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 11014.4,
-        "dates": [
-          "2027-01-10"
-        ]
-      },
-      {
-        "fare": 10625.44,
+        "fare": 10313.44,
         "dates": [
           "2027-01-24"
         ]
@@ -1086,7 +1217,7 @@
         ]
       },
       {
-        "fare": 9568.8,
+        "fare": 9687.36,
         "dates": [
           "2027-01-27"
         ]
@@ -1104,7 +1235,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10625.44,
+        "fare": 10088.8,
         "dates": [
           "2027-01-24"
         ]
@@ -1127,6 +1258,12 @@
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
+      {
+        "fare": 10484,
+        "dates": [
+          "2027-01-11"
+        ]
+      },
       {
         "fare": 10313.44,
         "dates": [
@@ -1159,7 +1296,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10014.96,
+        "fare": 10611.92,
         "dates": [
           "2027-01-26"
         ]
@@ -1177,13 +1314,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 7206.96,
+        "fare": 7475.28,
         "dates": [
           "2027-01-23"
         ]
       },
       {
-        "fare": 6270.96,
+        "fare": 6386.4,
         "dates": [
           "2027-01-26"
         ]
@@ -1207,9 +1344,14 @@
         ]
       },
       {
+        "fare": 4140,
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      {
         "fare": 6220,
         "dates": [
-          "2027-01-09",
           "2027-01-12"
         ]
       },
@@ -1219,7 +1361,8 @@
           "2027-01-16",
           "2027-01-19",
           "2027-01-23",
-          "2027-01-26"
+          "2027-01-26",
+          "2027-01-30"
         ]
       }
     ]
@@ -1235,9 +1378,33 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
+        "fare": 6498.72,
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
         "fare": 6392.64,
         "dates": [
           "2027-01-23"
+        ]
+      },
+      {
+        "fare": 7573.04,
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "fare": 8109.68,
+        "dates": [
+          "2027-01-28"
+        ]
+      },
+      {
+        "fare": 8270.88,
+        "dates": [
+          "2027-01-30"
         ]
       }
     ]
@@ -1256,7 +1423,8 @@
       {
         "fare": 16048,
         "dates": [
-          "2027-01-28"
+          "2027-01-28",
+          "2027-01-30"
         ]
       }
     ]
@@ -1273,9 +1441,9 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 16862.32,
+        "fare": 16782.24,
         "dates": [
-          "2027-01-28"
+          "2027-01-30"
         ]
       }
     ]
@@ -1291,7 +1459,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10841.76,
+        "fare": 10947.84,
         "dates": [
           "2027-01-26"
         ]
@@ -1309,7 +1477,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10534.96,
+        "fare": 10632.72,
         "dates": [
           "2027-01-17"
         ]
@@ -1327,23 +1495,17 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 8300,
+        "fare": 8200,
         "dates": [
-          "2027-01-07",
           "2027-01-09",
-          "2027-01-13"
+          "2027-01-13",
+          "2027-01-14"
         ]
       },
       {
         "fare": 8100,
         "dates": [
           "2027-01-12"
-        ]
-      },
-      {
-        "fare": 8200,
-        "dates": [
-          "2027-01-14"
         ]
       },
       {
@@ -1383,7 +1545,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 7310.96,
+        "fare": 7542.88,
         "dates": [
           "2027-01-23"
         ]
@@ -1407,7 +1569,7 @@
         ]
       },
       {
-        "fare": 11366.96,
+        "fare": 11801.68,
         "dates": [
           "2027-01-26"
         ]
@@ -1474,7 +1636,7 @@
         ]
       },
       {
-        "fare": 8766.96,
+        "fare": 8932.32,
         "dates": [
           "2027-01-23"
         ]
@@ -1491,12 +1653,6 @@
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
-      {
-        "fare": 8350.96,
-        "dates": [
-          "2027-01-06"
-        ]
-      },
       {
         "fare": 9990,
         "dates": [
@@ -1517,7 +1673,7 @@
     "note": "7h layover in Delhi.",
     "groups": [
       {
-        "fare": 7726.96,
+        "fare": 7871.52,
         "dates": [
           "2027-01-26"
         ]
@@ -1535,19 +1691,19 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10846.96,
+        "fare": 14872.8,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 9806.96,
+        "fare": 9993.12,
         "dates": [
           "2027-01-26"
         ]
       },
       {
-        "fare": 9286.96,
+        "fare": 9462.72,
         "dates": [
           "2027-01-27"
         ]
@@ -1565,7 +1721,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10846.96,
+        "fare": 11260.88,
         "dates": [
           "2027-01-26"
         ]
@@ -1583,7 +1739,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9494.96,
+        "fare": 9854.8,
         "dates": [
           "2027-01-26"
         ]
@@ -1620,7 +1776,25 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 11940,
+        "fare": 12980,
+        "dates": [
+          "2027-01-23"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Bangalore",
+    "destination": "Chandigarh",
+    "airline": "Akasa Air",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "QP 1751 · BLR 07:25 → IXC 10:25",
+    "termsConfirmed": false,
+    "baggage": "0 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 13638.32,
         "dates": [
           "2027-01-23"
         ]
@@ -1637,13 +1811,6 @@
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
-      {
-        "fare": 9860,
-        "dates": [
-          "2027-01-08",
-          "2027-01-28"
-        ]
-      },
       {
         "fare": 10833.44,
         "dates": [
@@ -1675,7 +1842,7 @@
         ]
       },
       {
-        "fare": 9776.8,
+        "fare": 10296.8,
         "dates": [
           "2027-01-21"
         ]
@@ -1684,6 +1851,18 @@
         "fare": 9132,
         "dates": [
           "2027-01-27"
+        ]
+      },
+      {
+        "fare": 9860,
+        "dates": [
+          "2027-01-28"
+        ]
+      },
+      {
+        "fare": 9652,
+        "dates": [
+          "2027-01-30"
         ]
       }
     ]
@@ -1699,7 +1878,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 8441.44,
+        "fare": 8649.44,
         "dates": [
           "2027-01-05"
         ]
@@ -1730,12 +1909,13 @@
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
-    "schedule": "6E 851 · BLR 18:00 → IXC 20:55",
+    "schedule": "6E 851 · BLR → IXC",
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
+    "note": "Please confirm flight times before booking.",
     "groups": [
       {
-        "fare": 10326.96,
+        "fare": 11608.24,
         "dates": [
           "2027-01-23"
         ]
@@ -1753,13 +1933,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 8233.44,
+        "fare": 9273.44,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 8753.44,
+        "fare": 8233.44,
         "dates": [
           "2027-01-06"
         ]
@@ -1768,6 +1948,18 @@
         "fare": 10313.44,
         "dates": [
           "2027-01-14"
+        ]
+      },
+      {
+        "fare": 10274.96,
+        "dates": [
+          "2027-01-15"
+        ]
+      },
+      {
+        "fare": 9758.08,
+        "dates": [
+          "2027-01-28"
         ]
       }
     ]
@@ -1800,6 +1992,12 @@
         "dates": [
           "2027-01-28"
         ]
+      },
+      {
+        "fare": 8924,
+        "dates": [
+          "2027-01-30"
+        ]
       }
     ]
   },
@@ -1815,7 +2013,7 @@
     "note": "4h 50m layover in Delhi.",
     "groups": [
       {
-        "fare": 10846.96,
+        "fare": 10947.84,
         "dates": [
           "2027-01-10"
         ]
@@ -1833,13 +2031,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 17944.96,
+        "fare": 18642.8,
         "dates": [
           "2027-01-22"
         ]
       },
       {
-        "fare": 18022.96,
+        "fare": 20957.84,
         "dates": [
           "2027-01-23"
         ]
@@ -1857,7 +2055,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10501.68,
+        "fare": 9981.68,
         "dates": [
           "2027-01-08"
         ]
@@ -1885,6 +2083,12 @@
         "dates": [
           "2027-01-29"
         ]
+      },
+      {
+        "fare": 10039.92,
+        "dates": [
+          "2027-01-30"
+        ]
       }
     ]
   },
@@ -1899,15 +2103,34 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 15522.8,
+        "fare": 10868.8,
         "dates": [
-          "2027-01-03"
+          "2027-01-17"
         ]
       },
       {
         "fare": 12460,
         "dates": [
           "2027-01-24"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Goa",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6694 · GOX → IXC",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "note": "Please confirm flight times before booking.",
+    "groups": [
+      {
+        "fare": 12239.52,
+        "dates": [
+          "2027-01-26"
         ]
       }
     ]
@@ -1923,6 +2146,12 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
+        "fare": 13620.64,
+        "dates": [
+          "2027-01-04"
+        ]
+      },
+      {
         "fare": 9015.52,
         "dates": [
           "2027-01-21"
@@ -1933,12 +2162,6 @@
         "dates": [
           "2027-01-24"
         ]
-      },
-      {
-        "fare": 12597.28,
-        "dates": [
-          "2027-01-26"
-        ]
       }
     ]
   },
@@ -1948,14 +2171,44 @@
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
-    "schedule": "6E 6694 · GOX 14:15 → IXC 16:55",
+    "schedule": "6E 724 · GOI 18:50 → IXC 21:30",
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 14540,
+        "fare": 10214.64,
         "dates": [
-          "2027-01-03"
+          "2027-01-05"
+        ]
+      },
+      {
+        "fare": 13857.76,
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      {
+        "fare": 12460,
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      {
+        "fare": 13669.52,
+        "dates": [
+          "2027-01-26"
+        ]
+      },
+      {
+        "fare": 10692,
+        "dates": [
+          "2027-01-27"
+        ]
+      },
+      {
+        "fare": 9964,
+        "dates": [
+          "2027-01-29"
         ]
       }
     ]
@@ -1978,45 +2231,9 @@
         ]
       },
       {
-        "fare": 12460,
-        "dates": [
-          "2027-01-11"
-        ]
-      },
-      {
         "fare": 13916,
         "dates": [
           "2027-01-17"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Goa",
-    "destination": "Chandigarh",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "domestic": true,
-    "schedule": "6E 724 · GOI 18:50 → IXC 21:30",
-    "termsConfirmed": false,
-    "baggage": "15 kg checked + 7 kg cabin",
-    "groups": [
-      {
-        "fare": 12460,
-        "dates": [
-          "2027-01-24"
-        ]
-      },
-      {
-        "fare": 13669.52,
-        "dates": [
-          "2027-01-26"
-        ]
-      },
-      {
-        "fare": 9964,
-        "dates": [
-          "2027-01-29"
         ]
       }
     ]
@@ -2033,7 +2250,7 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 10120,
+        "fare": 10328,
         "dates": [
           "2027-01-17"
         ]
@@ -2053,6 +2270,24 @@
     "groups": [
       {
         "fare": 10328,
+        "dates": [
+          "2027-01-17"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Goa",
+    "destination": "Delhi",
+    "airline": "Air India Express",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "IX 1507 · GOI 14:05 → DEL 16:45",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 11262.96,
         "dates": [
           "2027-01-17"
         ]
@@ -2113,19 +2348,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10536,
-        "dates": [
-          "2027-01-04"
-        ]
-      },
-      {
-        "fare": 9340,
+        "fare": 8820,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 9652,
+        "fare": 9912,
         "dates": [
           "2027-01-06"
         ]
@@ -2137,10 +2366,9 @@
         ]
       },
       {
-        "fare": 9860,
+        "fare": 10328,
         "dates": [
-          "2027-01-08",
-          "2027-01-17"
+          "2027-01-08"
         ]
       },
       {
@@ -2170,13 +2398,13 @@
       {
         "fare": 8456,
         "dates": [
-          "2027-01-13"
+          "2027-01-13",
+          "2027-01-14"
         ]
       },
       {
-        "fare": 8040,
+        "fare": 8560,
         "dates": [
-          "2027-01-14",
           "2027-01-15"
         ]
       },
@@ -2187,10 +2415,16 @@
         ]
       },
       {
-        "fare": 8941.68,
+        "fare": 9860,
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 8924,
         "dates": [
           "2027-01-18",
-          "2027-01-25"
+          "2027-01-24"
         ]
       },
       {
@@ -2202,13 +2436,14 @@
           "2027-01-22",
           "2027-01-23",
           "2027-01-28",
-          "2027-01-29"
+          "2027-01-29",
+          "2027-01-30"
         ]
       },
       {
-        "fare": 8924,
+        "fare": 8941.68,
         "dates": [
-          "2027-01-24"
+          "2027-01-25"
         ]
       },
       {
@@ -2236,9 +2471,14 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9860,
+        "fare": 7780,
         "dates": [
-          "2027-01-06",
+          "2027-01-06"
+        ]
+      },
+      {
+        "fare": 9548,
+        "dates": [
           "2027-01-11"
         ]
       },
@@ -2256,7 +2496,7 @@
         ]
       },
       {
-        "fare": 14540,
+        "fare": 14020,
         "dates": [
           "2027-01-26"
         ]
@@ -2303,6 +2543,18 @@
         "dates": [
           "2027-01-12"
         ]
+      },
+      {
+        "fare": 9028,
+        "dates": [
+          "2027-01-15"
+        ]
+      },
+      {
+        "fare": 9088.32,
+        "dates": [
+          "2027-01-19"
+        ]
       }
     ]
   },
@@ -2341,21 +2593,9 @@
         ]
       },
       {
-        "fare": 10128.32,
-        "dates": [
-          "2027-01-15"
-        ]
-      },
-      {
         "fare": 11428.32,
         "dates": [
           "2027-01-16"
-        ]
-      },
-      {
-        "fare": 10648.32,
-        "dates": [
-          "2027-01-19"
         ]
       },
       {
@@ -2389,9 +2629,27 @@
         ]
       },
       {
-        "fare": 13396,
+        "fare": 10348.8,
         "dates": [
           "2027-01-14"
+        ]
+      },
+      {
+        "fare": 9612.48,
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      {
+        "fare": 11755.92,
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 11255.68,
+        "dates": [
+          "2027-01-18"
         ]
       },
       {
@@ -2411,6 +2669,12 @@
         "dates": [
           "2027-01-27"
         ]
+      },
+      {
+        "fare": 11023.76,
+        "dates": [
+          "2027-01-30"
+        ]
       }
     ]
   },
@@ -2426,12 +2690,6 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 9472.08,
-        "dates": [
-          "2027-01-15"
-        ]
-      },
-      {
         "fare": 9192.32,
         "dates": [
           "2027-01-16"
@@ -2442,19 +2700,29 @@
         "dates": [
           "2027-01-17",
           "2027-01-18",
-          "2027-01-20",
-          "2027-01-21",
+          "2027-01-20"
+        ]
+      },
+      {
+        "fare": 8612,
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
+        "fare": 9548,
+        "dates": [
           "2027-01-22"
         ]
       },
       {
-        "fare": 11010.24,
+        "fare": 11113.2,
         "dates": [
           "2027-01-25"
         ]
       },
       {
-        "fare": 9652,
+        "fare": 9600,
         "dates": [
           "2027-01-27"
         ]
@@ -2473,27 +2741,9 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 9444,
+        "fare": 9392,
         "dates": [
           "2027-01-27"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Goa",
-    "destination": "Delhi",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "domestic": true,
-    "schedule": "6E 2152 · GOI 22:35 → DEL 23:10",
-    "termsConfirmed": false,
-    "baggage": "15 kg checked + 7 kg cabin",
-    "groups": [
-      {
-        "fare": 8716,
-        "dates": [
-          "2027-01-15"
         ]
       }
     ]
@@ -2510,7 +2760,7 @@
     "note": "Please confirm flight times before booking. Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 8508,
+        "fare": 8404,
         "dates": [
           "2027-01-24"
         ]
@@ -2528,13 +2778,13 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10896.88,
+        "fare": 9035.28,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 10648.32,
+        "fare": 9971.28,
         "dates": [
           "2027-01-07"
         ]
@@ -2547,10 +2797,15 @@
         ]
       },
       {
-        "fare": 8716,
+        "fare": 11755.92,
         "dates": [
-          "2027-01-13",
-          "2027-01-15"
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 9398.24,
+        "dates": [
+          "2027-01-19"
         ]
       },
       {
@@ -2576,22 +2831,37 @@
         "fare": 10787.68,
         "dates": [
           "2027-01-17",
-          "2027-01-19",
-          "2027-01-21",
           "2027-01-28"
         ]
       },
       {
-        "fare": 8716,
+        "fare": 8984.32,
         "dates": [
-          "2027-01-24",
-          "2027-01-29"
+          "2027-01-19"
+        ]
+      },
+      {
+        "fare": 9504.32,
+        "dates": [
+          "2027-01-21"
+        ]
+      },
+      {
+        "fare": 8612,
+        "dates": [
+          "2027-01-24"
         ]
       },
       {
         "fare": 9972.32,
         "dates": [
           "2027-01-25"
+        ]
+      },
+      {
+        "fare": 8716,
+        "dates": [
+          "2027-01-29"
         ]
       }
     ]
@@ -2607,19 +2877,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9652,
-        "dates": [
-          "2027-01-05"
-        ]
-      },
-      {
-        "fare": 9756,
-        "dates": [
-          "2027-01-06"
-        ]
-      },
-      {
-        "fare": 10024.32,
+        "fare": 10044.08,
         "dates": [
           "2027-01-08"
         ]
@@ -2643,19 +2901,14 @@
         ]
       },
       {
-        "fare": 10995.68,
+        "fare": 8716,
         "dates": [
-          "2027-01-18"
-        ]
-      },
-      {
-        "fare": 9712.32,
-        "dates": [
+          "2027-01-18",
           "2027-01-19"
         ]
       },
       {
-        "fare": 10544.32,
+        "fare": 8610.96,
         "dates": [
           "2027-01-20"
         ]
@@ -2695,70 +2948,8 @@
     "domestic": true,
     "schedule": "6E 6264 · GOI 15:20 → DEL 17:55",
     "termsConfirmed": false,
-    "baggage": "15 kg checked",
-    "note": "Please confirm cabin baggage before booking.",
-    "groups": [
-      {
-        "fare": 16620,
-        "dates": [
-          "2027-01-03"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Goa",
-    "destination": "Delhi",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "domestic": true,
-    "schedule": "6E 6264 · GOI 15:20 → DEL 17:55",
-    "termsConfirmed": false,
-    "baggage": "15 kg checked + 0 kg cabin",
-    "note": "Please confirm cabin baggage before booking.",
-    "groups": [
-      {
-        "fare": 17088,
-        "dates": [
-          "2027-01-03"
-        ]
-      },
-      {
-        "fare": 12676.32,
-        "dates": [
-          "2027-01-11"
-        ]
-      },
-      {
-        "fare": 11324.32,
-        "dates": [
-          "2027-01-17"
-        ]
-      },
-      {
-        "fare": 10787.68,
-        "dates": [
-          "2027-01-24"
-        ]
-      }
-    ]
-  },
-  {
-    "origin": "Goa",
-    "destination": "Delhi",
-    "airline": "IndiGo",
-    "kind": "One way",
-    "domestic": true,
-    "schedule": "6E 6264 · GOI 15:20 → DEL 17:55",
-    "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
-      {
-        "fare": 10640,
-        "dates": [
-          "2027-01-05"
-        ]
-      },
       {
         "fare": 10692,
         "dates": [
@@ -2766,9 +2957,21 @@
         ]
       },
       {
+        "fare": 13201.52,
+        "dates": [
+          "2027-01-11"
+        ]
+      },
+      {
         "fare": 11636.32,
         "dates": [
           "2027-01-14"
+        ]
+      },
+      {
+        "fare": 12331.04,
+        "dates": [
+          "2027-01-17"
         ]
       },
       {
@@ -2794,6 +2997,62 @@
         "dates": [
           "2027-01-28"
         ]
+      },
+      {
+        "fare": 10273.92,
+        "dates": [
+          "2027-01-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Goa",
+    "destination": "Delhi",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 6264 · GOI 15:20 → DEL 17:55",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 0 kg cabin",
+    "note": "Please confirm cabin baggage before booking.",
+    "groups": [
+      {
+        "fare": 12676.32,
+        "dates": [
+          "2027-01-11"
+        ]
+      },
+      {
+        "fare": 11324.32,
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      {
+        "fare": 10787.68,
+        "dates": [
+          "2027-01-24"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Hyderabad",
+    "destination": "Amritsar",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 707, 6E 5270 · HYD 06:45 → ATQ 13:50",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "note": "3h 30m layover in Delhi.",
+    "groups": [
+      {
+        "fare": 10611.92,
+        "dates": [
+          "2027-01-23"
+        ]
       }
     ]
   },
@@ -2808,7 +3067,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 11886.96,
+        "fare": 12114.72,
         "dates": [
           "2027-01-23"
         ]
@@ -2826,7 +3085,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 6998.96,
+        "fare": 7258.96,
         "dates": [
           "2027-01-23"
         ]
@@ -2845,7 +3104,7 @@
     "note": "6h 10m layover in Mumbai.",
     "groups": [
       {
-        "fare": 9806.96,
+        "fare": 9993.12,
         "dates": [
           "2027-01-23"
         ]
@@ -2863,7 +3122,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10061.76,
+        "fare": 10651.44,
         "dates": [
           "2027-01-23"
         ]
@@ -2881,35 +3140,41 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 15060,
+        "fare": 12980,
         "dates": [
           "2027-01-05"
         ]
       },
       {
-        "fare": 9981,
+        "fare": 10380,
         "dates": [
           "2027-01-09"
         ]
       },
       {
-        "fare": 10900,
+        "fare": 9860,
         "dates": [
           "2027-01-12"
         ]
       },
       {
-        "fare": 9286.96,
+        "fare": 8819,
         "dates": [
           "2027-01-16"
         ]
       },
       {
+        "fare": 8820,
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      {
         "fare": 11940,
         "dates": [
-          "2027-01-19",
           "2027-01-23",
-          "2027-01-26"
+          "2027-01-26",
+          "2027-01-30"
         ]
       }
     ]
@@ -2926,7 +3191,7 @@
     "note": "Please confirm flight times before booking.",
     "groups": [
       {
-        "fare": 9719.6,
+        "fare": 9981.68,
         "dates": [
           "2027-01-12"
         ]
@@ -2946,7 +3211,37 @@
       {
         "fare": 6498.72,
         "dates": [
-          "2027-01-26",
+          "2027-01-26"
+        ]
+      },
+      {
+        "fare": 6301.12,
+        "dates": [
+          "2027-01-28"
+        ]
+      },
+      {
+        "fare": 6164.88,
+        "dates": [
+          "2027-01-30"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Leh",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
+    "schedule": "6E 2356 · IXL 09:45 → IXC 10:45",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 0 kg cabin",
+    "note": "Please confirm cabin baggage before booking.",
+    "groups": [
+      {
+        "fare": 7141.44,
+        "dates": [
           "2027-01-28"
         ]
       }
@@ -2963,7 +3258,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 10189.68,
+        "fare": 11021.68,
         "dates": [
           "2027-01-07"
         ]
@@ -2975,31 +3270,31 @@
         ]
       },
       {
-        "fare": 8974.96,
+        "fare": 9699.84,
         "dates": [
           "2027-01-14"
         ]
       },
       {
-        "fare": 7933.92,
+        "fare": 7934.96,
         "dates": [
           "2027-01-16"
         ]
       },
       {
-        "fare": 7048.88,
+        "fare": 8646.32,
         "dates": [
           "2027-01-19"
         ]
       },
       {
-        "fare": 7357.76,
+        "fare": 6605.84,
         "dates": [
           "2027-01-21"
         ]
       },
       {
-        "fare": 6652.64,
+        "fare": 6821.12,
         "dates": [
           "2027-01-23"
         ]
@@ -3018,15 +3313,14 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 10328,
+        "fare": 9808,
         "dates": [
-          "2027-01-07"
+          "2027-01-19"
         ]
       },
       {
         "fare": 6688,
         "dates": [
-          "2027-01-19",
           "2027-01-21",
           "2027-01-26",
           "2027-01-28"
@@ -3046,15 +3340,15 @@
     "note": "Please confirm cabin baggage before booking.",
     "groups": [
       {
-        "fare": 10789.76,
+        "fare": 10355.04,
         "dates": [
-          "2027-01-07"
+          "2027-01-19"
         ]
       },
       {
-        "fare": 7076.96,
+        "fare": 7141.44,
         "dates": [
-          "2027-01-19"
+          "2027-01-21"
         ]
       }
     ]
@@ -3089,13 +3383,19 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 8662.96,
+        "fare": 8720.16,
+        "dates": [
+          "2027-01-12"
+        ]
+      },
+      {
+        "fare": 8826.24,
         "dates": [
           "2027-01-13"
         ]
       },
       {
-        "fare": 9078.96,
+        "fare": 9422.16,
         "dates": [
           "2027-01-23"
         ]
@@ -3126,6 +3426,24 @@
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
+    "schedule": "6E 5233 · BOM 22:05 → IXC 00:20",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 9582.32,
+        "dates": [
+          "2027-01-23"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Mumbai",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
     "schedule": "6E 5233 · BOM 22:05 → IXC 00:20+1",
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
@@ -3144,14 +3462,44 @@
     "airline": "IndiGo",
     "kind": "One way",
     "domestic": true,
+    "schedule": "6E 2264 · NMI 15:35 → IXC 17:50",
+    "termsConfirmed": false,
+    "baggage": "15 kg checked + 7 kg cabin",
+    "groups": [
+      {
+        "fare": 10395.6,
+        "dates": [
+          "2027-01-23"
+        ]
+      }
+    ]
+  },
+  {
+    "origin": "Navi Mumbai",
+    "destination": "Chandigarh",
+    "airline": "IndiGo",
+    "kind": "One way",
+    "domestic": true,
     "schedule": "6E 494 · NMI 11:40 → IXC 13:50",
     "termsConfirmed": false,
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9182.96,
+        "fare": 8401.92,
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      {
+        "fare": 9356.64,
         "dates": [
           "2027-01-14"
+        ]
+      },
+      {
+        "fare": 10404.96,
+        "dates": [
+          "2027-01-23"
         ]
       }
     ]
@@ -3167,9 +3515,15 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 7912.08,
+        "fare": 8060.8,
         "dates": [
           "2027-01-23"
+        ]
+      },
+      {
+        "fare": 7659.36,
+        "dates": [
+          "2027-01-26"
         ]
       }
     ]
@@ -3185,7 +3539,7 @@
     "baggage": "15 kg checked + 7 kg cabin",
     "groups": [
       {
-        "fare": 9598.96,
+        "fare": 9780.96,
         "dates": [
           "2027-01-13"
         ]
