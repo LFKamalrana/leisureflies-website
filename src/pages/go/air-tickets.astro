@@ -1,0 +1,103 @@
+---
+import { SITE } from '../../data/site.js';
+import Tracking from '../../components/Tracking.astro';
+import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
+import '../../styles/global.css';
+const phone = SITE.phones[0];
+const chat = 'https://wa.me/' + SITE.waNumber + '?text=';
+---
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flight quotes from Chandigarh | LeisureFlies Travels</title>
+  <meta name="description" content="Compare domestic and international air tickets with a Chandigarh travel agent. Ask for fares, flight times and baggage details on WhatsApp." />
+  <link rel="icon" href="/favicon.ico" />
+  <Tracking />
+</head>
+<body>
+  <div class="top"><a href="/"><img src="/img/logo-mark.png" alt="" width="43" height="43"/>LeisureFlies Travels</a>
+    <a href={`tel:${phone.tel}`}>Call {phone.label}</a></div>
+  <main>
+    <section class="hero">
+      <img src="/img/hero-dubai.jpg" alt="" fetchpriority="high" />
+      <div><b>CHANDIGARH &nbsp; / &nbsp; AIR TICKETING</b>
+        <h1>Where are you flying next?</h1>
+        <p>Compare fares, timings and baggage on domestic and international flights with our Chandigarh team.</p>
+      </div>
+    </section>
+    <section class="desk">
+      <h2>Get a flight quote</h2>
+      <p>Share your trip details or request a call on WhatsApp.</p>
+      <div id="route">
+        <label>From<input id="from" placeholder="City or airport" maxlength="55" autocomplete="off"/></label>
+        <label>To<input id="to" placeholder="Destination" maxlength="55" autocomplete="off"/></label>
+        <label>Departure<input id="out" type="date"/></label>
+        <label>Return (optional)<input id="back" type="date"/></label>
+        <label>Travellers<input id="people" type="number" min="1" max="999" value="1" /></label>
+        <label>Cabin<select id="seat"><option>Economy</option><option>Premium economy</option><option>Business</option><option>First</option></select></label>
+      </div>
+      <p id="warning" role="alert"></p>
+      <a class="quote" id="fare" href={chat+encodeURIComponent('I would like a flight quote from LeisureFlies.')} target="_blank" rel="noopener noreferrer"><WhatsAppIcon />Get quote on WhatsApp</a>
+      <a class="quote alt" id="callback" href={chat+encodeURIComponent('Please call me about air tickets.')} target="_blank" rel="noopener noreferrer">Request a callback via WhatsApp</a>
+      <small>Tap Send in WhatsApp to reach our desk at {phone.label}. Fares and seats are subject to availability.</small>
+    </section>
+  </main>
+  <div class="bottom"><div><strong>{SITE.legalName}</strong><br/>{SITE.address.join(', ')}</div><a href="/legal">Privacy &amp; terms</a></div>
+  <script is:inline define:vars={{chat}}>
+    (() => {
+      const el = id => document.getElementById(id);
+      const input = id => el(id).value.trim();
+      const tag = new URLSearchParams(location.search).get('utm_content');
+      const code = tag==='international'?'I':tag==='domestic'?'D':tag==='local'?'L':'A';
+      const ref = 'AIR27'+code+'-'+crypto.randomUUID().slice(0,8).toUpperCase();
+      const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
+      el('out').min=today;
+      function update() {
+        el('back').min=input('out')||today;
+        const trip = [input('from') && 'From '+input('from'),input('to') && 'To '+input('to'),input('out') && 'Departure '+input('out'),input('back') && 'Return '+input('back'),input('people')+' traveller(s)',input('seat')].filter(Boolean).join(' · ');
+        el('fare').href=chat+encodeURIComponent('[WA '+ref+'] Please quote flights including taxes and baggage. '+trip);
+        el('callback').href=chat+encodeURIComponent('[WA '+ref+'] Please call me about air tickets. '+trip);
+        el('warning').textContent='';
+      }
+      el('route').addEventListener('input',update);
+      el('route').addEventListener('change',update);
+      for(const id of ['fare','callback']) el(id).addEventListener('click',e=>{
+        update();
+        if(!input('people')||!el('people').validity.valid||!el('out').validity.valid||!el('back').validity.valid||(input('back')&&!input('out'))){
+          e.preventDefault();e.stopPropagation();el('warning').textContent='Check the dates and enter at least one traveller.';return;
+        }
+        if(input('from')&&input('from').toLowerCase()===input('to').toLowerCase()){
+          e.preventDefault();e.stopPropagation();el('warning').textContent='Choose different departure and arrival cities.';return;
+        }
+        window.gtag?.('event','air_'+id+'_click',{air_group:code});
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
+<style>
+  .top,main,.bottom{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+  .top,.bottom{padding:20px 0;gap:10px;flex-wrap:wrap}
+  a{display:flex;align-items:center;gap:9px;font-weight:800;color:#084852;text-decoration:none}
+  main{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:white;box-shadow:var(--shadow);border-radius:24px;overflow:hidden}
+  .hero{position:relative;display:flex;align-items:flex-end;isolation:isolate;background:#08323b;color:white}
+  .hero img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero:after{content:'';background:linear-gradient(transparent 15%,#062f3beF 90%);z-index:-1}
+  .hero div,.desk{padding:clamp(22px,3vw,44px)}
+  b{font-size:12px;letter-spacing:2px;color:#ffe098}
+  h1{font-size:clamp(35px,4.3vw,59px);margin:12px 0}
+  h2{font-size:32px}
+  p{margin:8px 0 18px}
+  #route{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  label{display:grid;font-size:14px;font-weight:bold;gap:4px;min-width:0}
+  input,select{font:inherit;font-weight:400;font-size:16px;border-radius:9px;padding:10px 8px;border:1px solid #a4bec2;color:var(--ink);background:white;min-width:0;width:100%;height:47px}
+  .quote{background:#076644;color:white;border-radius:12px;padding:13px 8px;justify-content:center;text-align:center;line-height:1.25}
+  .quote svg{width:24px;height:24px}
+  .alt{background:#e5f5f6;color:#104854;margin:10px 0;font-size:15px}
+  small,.bottom{font-size:14px;color:#466771}
+  #warning{color:#9b301d;font-size:15px}
+  @media(max-width:760px){main{grid-template-columns:100%}.hero:after{background:#042431a8}.hero div,.desk{padding:18px}.hero p{margin-bottom:0;font-size:15px}.top{font-size:14px;padding:12px 0}.top img{width:29px;height:29px}.desk h2{font-size:26px}.desk p{font-size:15px}#route{gap:10px}.top a:last-child{font-size:13px}input,select{padding:8px 4px}}
+</style>
